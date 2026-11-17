@@ -1,0 +1,12 @@
+title: '? Could the old title have been folded under ''health \ jbb'' when you looked?'
+pid: d4229608-9227-49f7-b0a6-6fa6467f666f
+body: |2-
+  If you think so, or cannot remember, nothing will be changed. If you are sure
+  it was not folded, say so under this note, and the Emacs client's redraw will
+  be examined. If you do not answer, it is taken for a fold, and nothing is built.
+contains:
+- 9ea02390-c218-4280-a5d5-bf3ea9a8317c
+subscribesTo:
+- ef56e0e2-3992-4121-85cd-562be0894b9a
+overrides:
+- ef56e0e2-3992-4121-85cd-562be0894b9a

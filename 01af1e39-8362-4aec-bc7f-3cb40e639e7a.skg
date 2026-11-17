@@ -1,0 +1,6 @@
+title: '"Informs" is *not* reified.'
+pid: 01af1e39-8362-4aec-bc7f-3cb40e639e7a
+body: |2-
+  If N is a response to M, a containerward-ancestor of M already watches
+  some containerward-ancestor of N. N's existence is therefore enough to know
+  that M's author will be informed of N.

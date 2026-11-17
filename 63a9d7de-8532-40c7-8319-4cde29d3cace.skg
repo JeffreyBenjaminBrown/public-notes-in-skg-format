@@ -1,0 +1,8 @@
+title: A node's forks folder could be a contentward-inherited node.
+pid: 63a9d7de-8532-40c7-8319-4cde29d3cace
+body: |2-
+  Imagine if I, in writing A, could create a node like F.
+  Every author would need a special "myself" node,
+  which would be (probably most of) the leaves of F.
+contains:
+- dcab75c6-d7fc-476d-be68-6344223e8c9f

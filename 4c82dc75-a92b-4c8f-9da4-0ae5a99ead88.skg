@@ -1,0 +1,15 @@
+title: Bifurcate C-c r n c etc.
+pid: 4c82dc75-a92b-4c8f-9da4-0ae5a99ead88
+body: |2-
+  That is one command in a family of six that go to the next/previous something.
+  Currently they go even to a change like this:
+  #+begin_example
+    - x
+    -- its mentioners changed
+    --- y // this
+  #+end_example
+  It turns out I usually don't care. So I'd like C-c r n c
+  to go only to the first change in an owned direction,
+  thereby skipping changes like the one marked "// this".
+
+  To include both directions, capitalize the last letter (e.g. C-c r n C).

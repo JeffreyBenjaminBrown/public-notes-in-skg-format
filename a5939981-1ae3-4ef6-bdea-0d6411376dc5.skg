@@ -1,0 +1,11 @@
+title: 'Order in a flat forks folder: what the note forks, in its own order; then what forks it, in your config''s order; then the rest, nearest first?'
+pid: a5939981-1ae3-4ef6-bdea-0d6411376dc5
+body: |2-
+  Recommended: yes. The first part you reorder by hand, as today; the
+  other two follow the graph and your config.
+contains:
+- df376f81-c049-4943-9382-3450ee2f57ea
+subscribesTo:
+- 87c4a3fc-0757-4ec3-87a3-4f6af2dc3a14
+overrides:
+- 87c4a3fc-0757-4ec3-87a3-4f6af2dc3a14

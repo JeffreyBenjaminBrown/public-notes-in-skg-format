@@ -1,0 +1,11 @@
+title: Under a forker or forkee, its containers folder comes after its hiddenIn folder and before its content, folded?
+pid: 96784756-0016-4627-9dab-0822a3754dae
+body: |2-
+  Folded means only the folder's headline shows until you open it.
+  If you do not answer: built this way.
+contains:
+- e1c0c0ea-ed77-47f5-97f2-e887576b490f
+subscribesTo:
+- 5a2d910f-ad6a-45e1-84dd-b18903775202
+overrides:
+- 5a2d910f-ad6a-45e1-84dd-b18903775202

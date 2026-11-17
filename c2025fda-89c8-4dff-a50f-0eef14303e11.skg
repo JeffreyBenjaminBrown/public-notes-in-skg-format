@@ -1,0 +1,7 @@
+title: what they are
+pid: c2025fda-89c8-4dff-a50f-0eef14303e11
+body: |2-
+  Writer might have to indicate which edge was replaced with which.
+  Viewnode begins with parent graphnode.
+  Can be copied other places, and deleted there.
+  Its history is now recorded.

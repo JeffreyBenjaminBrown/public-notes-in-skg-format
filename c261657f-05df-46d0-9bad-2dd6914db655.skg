@@ -1,0 +1,20 @@
+title: considering EC2
+pid: c261657f-05df-46d0-9bad-2dd6914db655
+body: |2-
+  The host computer is a 14-eh1047nr. It runs XFCE on NixOS, has 16 GB RAM
+  and 512 GB disk space. We are in a docker container. Claude in my browser
+  estimates that I could rent a similar uint with 8 GB RAM for about $10/mo:
+
+  | Instance                    | vCPU / RAM | On-demand  | 1-yr reserved | + 128 GB disk |
+  | c7i.xlarge: single-threaded | 4 / 8 GB   | $130.31/mo | $86.20/mo     | ~$10/mo       |
+  | c7i.2xlarge: multi-core     | 8 / 16 GB  | $260.61/mo | $172.40/mo    | ~$10/mo       |
+
+  That's horrendously expensive. What's the minimum system we could develop on,
+  and what would that cost?
+
+  The big bottleneck is the test suite, I think. I'm interested in what
+  to do about that -- make them faster? use them smarter?
+
+  I for a while rented an EC2 instance for around $8 a month total.
+  It seemed pretty good. I wasn't running NixOS. We would have to do similar.
+  On AWS we would probably run outside even Docker.

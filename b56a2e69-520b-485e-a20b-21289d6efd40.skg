@@ -1,0 +1,6 @@
+title: let's make your and my skgconfigs
+pid: b56a2e69-520b-485e-a20b-21289d6efd40
+body: |2-
+  into their own git repos, with each containing subrepos (is that the word?)
+  for each skgrepo we are respectively responsible for.
+  data/claude/skgconfig.toml and each data/claude/team/NAME/skgconfig.toml

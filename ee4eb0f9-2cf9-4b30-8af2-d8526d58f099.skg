@@ -1,0 +1,5 @@
+title: At a mirrored node one should choose every author shown.
+pid: ee4eb0f9-2cf9-4b30-8af2-d8526d58f099
+body: |2-
+  They might share the same nodes in different order.
+  In that case the order of your skgrepos determines it.

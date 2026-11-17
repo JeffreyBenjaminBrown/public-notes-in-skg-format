@@ -1,0 +1,21 @@
+title: 'Pruning part of a subscription : feasible, granularly.'
+pid: 96947458-8812-4000-8503-fcef47df8612
+body: |2-
+  Suppose your A contains B contains C contains D.
+  I look at C and decide I don't need to see beyond it.
+  I can just delete D from C. That makes me a fork C' of your C.
+  Now I won't be informed of changes to D or under it (because the recursion
+  to find unprocessed changes should not traverse from container R to content T
+  for which my overrider R' of R hides T).
+  But I'll still be informed if you add to C.
+  If I don't want to hear about C at all, I can hide C.
+
+  But what if I still want to know about C's existence,
+  just not be updated about it?
+  In that case I can replace the content rel from B to C with a link,
+  which makes me a fork B' of your B.
+  In the body of the node with the link
+  I am likely to explain why I buried it under the link
+  (relative to the contains relationship, the link relationship is like burial,
+  in the sense that it puts the mentioned thing "farther away":
+  the user has to do a little extra work to see it).

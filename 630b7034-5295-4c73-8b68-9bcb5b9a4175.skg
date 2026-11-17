@@ -1,0 +1,10 @@
+title: the note itself
+pid: 630b7034-5295-4c73-8b68-9bcb5b9a4175
+body: |2-
+  And where it's still ambiguous
+  -- say, my skgrepo R holds F and G which both fork
+  Q from another repo, and we have to decide how to show Q
+  -- pick arbitrarily in whatever way is convenient.
+  It is legal but probably dumb for a user to keep multiple forks
+  of the same note, and they'll be able to see what's in the fork not chosen
+  easily enough, so I'm not too worried about that edge case.

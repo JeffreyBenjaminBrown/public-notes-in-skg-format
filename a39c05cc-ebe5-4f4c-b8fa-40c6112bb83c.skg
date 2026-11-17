@@ -1,0 +1,12 @@
+title: In "After", I read the second "its forkers" as "its forkees". Right?
+pid: a39c05cc-ebe5-4f4c-b8fa-40c6112bb83c
+body: |2-
+  Your x is then both forker and forkee of mine, so by the rule of
+  mutuals it stands once, writable, among the forkees, and again,
+  write-protected, among the mutuals under the forkers.
+contains:
+- bbb031ac-e0a1-40ec-97d4-d4d48ff3f049
+subscribesTo:
+- 5950a4c2-16ed-4b77-9487-407be2a40f5e
+overrides:
+- 5950a4c2-16ed-4b77-9487-407be2a40f5e

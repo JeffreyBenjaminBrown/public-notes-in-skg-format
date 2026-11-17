@@ -1,0 +1,13 @@
+title: 'Names: ''its forks'' is the folder, labelled "It forks these, or these fork it."'
+pid: 8b32d04e-37bf-4139-b711-4853e0ee7746
+body: |2-
+  Its two folders of hides: "it hides these, from its forks"
+  (hiddenInForkPartner) and "b hides these, but nothing it forks or that
+  forks it contains them" (hiddenOutsideOfForkPartners). C-c l f draws
+  'its forks'. Recommended: these names.
+contains:
+- 7328ba5c-a5ef-462d-9564-9429d1665479
+subscribesTo:
+- de2e095a-36e0-4fa1-b530-0a629dd07d55
+overrides:
+- de2e095a-36e0-4fa1-b530-0a629dd07d55

@@ -1,0 +1,15 @@
+title: 'A foreign forker or forkee as such: may you cut from it, though not retitle it?'
+pid: 7b29c60d-9699-4db2-afb3-14c413118c87
+body: |2-
+  Your note says they are not editable if foreign, but that content can
+  be cut from either. A cut is read only under an occurrence that holds
+  the node's editability. So a foreign one would hold it, its children
+  could be cut (hiding them in your note), and an edit of its title or
+  body would refuse the save, as an edit of a subscribee's does today.
+  If you do not answer: built this way.
+contains:
+- 274645f6-db04-4875-a486-ad4497d32bcb
+subscribesTo:
+- 0777896e-d0fe-4bb6-bd83-f52a5428bb43
+overrides:
+- 0777896e-d0fe-4bb6-bd83-f52a5428bb43

@@ -1,0 +1,11 @@
+title: Doesn't drawing unfold BFS?
+pid: 2010106a-263c-459a-b1af-c1c4bf162833
+body: |2-
+  If so, then the first one drawn writable will be the one I can edit the text of:
+  #+begin_example
+    - (me) x
+    -- it subscribes to these
+    --- (you) x
+    ---- (write-protected) n
+    -- (you, editable) x
+  #+end_example

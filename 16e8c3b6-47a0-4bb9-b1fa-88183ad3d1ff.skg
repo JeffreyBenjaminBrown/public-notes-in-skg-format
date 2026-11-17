@@ -1,0 +1,21 @@
+title: 'example: forking a forker'
+pid: 16e8c3b6-47a0-4bb9-b1fa-88183ad3d1ff
+body: |2-
+  Before:
+  #+begin_example
+    - (me, editable) x
+    -- its forkers
+    --- (you, editable) x
+    ---- y  // suppose I cut this and put it under x
+    ---- z
+  #+end_example
+  After:
+  #+begin_example
+    - (me, editable) x
+    -- its forkees
+    --- (you, editable) x
+    ---- z
+    -- its forkers
+    --- (you, write-protected) x
+    -- y
+  #+end_example

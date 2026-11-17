@@ -1,0 +1,14 @@
+title: mutuals are deduplicated
+pid: 89d14cfc-2062-408e-9a54-ad37c0c54b15
+body: |2-
+  Forkees are listed before forkers,
+  and forkers that are also forkees are buried:
+  #+begin_example
+    - (me) x
+    -- its forkees
+    --- (you, writable) x
+    -- its forkers
+    --- (someone) x
+    --- and these mutuals (they fork <b> and are forked by <b>)
+    ---- (you, write-protected) x
+  #+end_example

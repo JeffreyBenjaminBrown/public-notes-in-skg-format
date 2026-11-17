@@ -6,8 +6,12 @@ pid: 96b1ca65-3afd-4840-8d84-a0642b1a1b4e
 body: |2-
   = git diff views, both personal and when viewing others' data
 contains:
+- 86205c83-4ab4-4e41-8be7-97668afa4015
 - 115e11c8-0e2e-46fe-9a5c-5e693324bb03
 - e4318db1-4216-4c5b-a889-21d767d155a6
+- 47d6b8ed-ccb1-473f-892a-7f1c9c71b89c
 - 021a24e9-6ab3-4c19-8540-2a64178e5451
+- f64e6322-7b69-4a3f-8909-8012847639f5
+- e9e5819f-a667-44db-b120-a381089042a1
 flags:
 - Had_ID_Before_Import

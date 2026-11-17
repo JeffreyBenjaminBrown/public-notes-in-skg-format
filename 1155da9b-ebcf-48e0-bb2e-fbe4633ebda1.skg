@@ -1,0 +1,11 @@
+title: 'A new child typed under a forker or forkee as such: whose content does it join?'
+pid: 1155da9b-ebcf-48e0-bb2e-fbe4633ebda1
+body: |2-
+  Recommended: that node's, when you own it; when it is foreign, the
+  save is refused with a message saying so.
+contains:
+- 720df368-e6b5-4d49-982f-e58bb9258999
+subscribesTo:
+- f3b655b7-2c0b-48ea-b81f-e3a12d8f09b8
+overrides:
+- f3b655b7-2c0b-48ea-b81f-e3a12d8f09b8

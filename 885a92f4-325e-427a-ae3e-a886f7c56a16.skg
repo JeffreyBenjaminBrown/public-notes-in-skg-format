@@ -1,0 +1,12 @@
+title: Should such a mirror explain a hide, as a direct fork does?
+pid: 885a92f4-325e-427a-ae3e-a886f7c56a16
+body: |2-
+  If your note hides w and only Tracy's t contains w, w would stand
+  under t, not in the folder of hides with no reason. Recommended: yes,
+  so that every member of the folder counts alike.
+contains:
+- 0910e20d-1301-4a2e-bf52-02c6d4662f55
+subscribesTo:
+- 5f6130d6-9691-4384-aa76-34e132512b74
+overrides:
+- 5f6130d6-9691-4384-aa76-34e132512b74

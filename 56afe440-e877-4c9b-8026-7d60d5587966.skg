@@ -1,0 +1,7 @@
+title: If not, implement an SO herald.
+pid: 56afe440-e877-4c9b-8026-7d60d5587966
+body: |2-
+  If X subscribes to the same thing it overrides,
+  show that in X's heralds via a single OS herald.
+  Reserve O for an override without a like-directed subscription,
+  and S for a subscription without a like-directed override.

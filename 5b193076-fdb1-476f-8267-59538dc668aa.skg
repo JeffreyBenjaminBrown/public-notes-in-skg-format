@@ -1,0 +1,15 @@
+title: minimal update-spanning forest
+pid: 5b193076-fdb1-476f-8267-59538dc668aa
+body: |2-
+  A command to show the user a minimal containerward forest
+  that spans all of their forks with unconsumed content.
+  The user gets to decide at each invocation whether forks includes
+  only nodes theirs subscribe to, or only nodes that subscribe to theirs, or both.
+  (I expect to use both a lot, because if you fork my node to respond to it,
+  I don't subscribe to your fork yet, and I want to see your response.)
+
+  Construction of a minimal containerward forest for unconsumed subscribed-to content
+  resembles that of one for uncommitted changes in one's own graph.
+
+  In that forest, 'goto next unprocessed' works like in the diff view,
+  except 'unprocessed' means something different.

@@ -1,0 +1,6 @@
+title: Let's change the herald of the hidden folders
+pid: 00796510-2f64-41cc-b461-ef84987aa361
+body: |2-
+  hiddenOutsideOfSubscribeeFolder and hiddenInSubscribeeFolder
+  both currently say "the subscribing ancestor".
+  They should just write "b" or "c" instead, in the "high" (yellow) font.

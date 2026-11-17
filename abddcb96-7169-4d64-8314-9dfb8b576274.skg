@@ -1,0 +1,27 @@
+title: create and/or "plan-complete" something in the "action subgraph"
+pid: abddcb96-7169-4d64-8314-9dfb8b576274
+body: |2-
+  The "action subgraph" contains goals, actions, choices,
+  and other information those things depend on.
+  Actions can claim to advance goals, to depend on other actions,
+  to depend on choices, and to depend on other information.
+
+  Goals can be vague (make it more elegant, make it simpler)
+  or concrete. Maybe the distinction between goal and action is blurry.
+  (That's no hindrance to us because this graph is untyped.)
+
+  Information is complete in the eyes of an action requiring it
+  if no further detail would be worth knowing before trying to execute it.
+  (Is this too high a bar?)
+
+  Note that the author who wrote and understood the action
+  need not be the author who wrote and understood something it depends on.
+
+  An action is complete if:
+  - all its benefits (the goals it advances) are enumerated
+  - every choice and action it would depend on is enumerated
+  - the information it requires is provided,
+    in sufficient detail that nobody would reasonably need more
+    before trying to execute it
+contains:
+- 85005797-229e-4d2c-b84d-a21f75004877

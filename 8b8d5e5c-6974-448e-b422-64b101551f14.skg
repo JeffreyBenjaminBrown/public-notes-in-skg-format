@@ -1,0 +1,7 @@
+title: TODO Let's
+pid: 8b8d5e5c-6974-448e-b422-64b101551f14
+body: |2-
+  - rename that "C-c v o : skg-override-perspective"
+  - let it cycle among every viewer whose view is in the buffer
+  - name the reader's perspective in the minibuffer upon switching
+    (you get minibuffer feedback in skg-for-ai, right?)

@@ -1,0 +1,11 @@
+title: TODO yes, and also folder what mine hides of it
+pid: bb7e7b6e-8211-432a-a748-b2650088c82f
+body: |2-
+  like this:
+  #+begin_example
+    - (me) x
+    -- its subscribers
+    --- (you) x
+    ---- <a> contains these but <c> hides them
+    ----- (something my x hides that your x contains)
+  #+end_example

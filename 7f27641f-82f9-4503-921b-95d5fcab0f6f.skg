@@ -1,0 +1,6 @@
+title: I can't promise that, no.
+pid: 7f27641f-82f9-4503-921b-95d5fcab0f6f
+body: |2-
+  Can you put logging in place that will record what happened, so I don't need to?
+  We wouldn't need to keep more than, say, the last ten buffers I've rendered,
+  to keep the memory small.

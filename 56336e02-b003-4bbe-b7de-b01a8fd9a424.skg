@@ -1,0 +1,5 @@
+title: For both, the edge's owning node subscribes to the other.
+pid: 56336e02-b003-4bbe-b7de-b01a8fd9a424
+body: |2-
+  "Subscribes" need not be part of the graph's representation;
+  it is just a useful for how these sharing relationships affect display.

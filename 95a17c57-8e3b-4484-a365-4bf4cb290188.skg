@@ -1,0 +1,13 @@
+title: herald integrated content not shown in this buffer
+pid: 95a17c57-8e3b-4484-a365-4bf4cb290188
+body: |2-
+  Consider:
+  #+begin_example
+    - (me) x
+    -- its forks
+    --- (you) x
+    ---- "it also contains these, which your graph contains"
+    ----- a
+  #+end_example
+  If a is not shown in this buffer, it should be specially heralded
+  on the "(you) x" line, so that a reader knows to go looking for it.

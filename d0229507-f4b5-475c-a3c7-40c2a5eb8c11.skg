@@ -1,0 +1,12 @@
+title: Draw 'its forks' unasked whenever a note has a fork in either direction?
+pid: d0229507-f4b5-475c-a3c7-40c2a5eb8c11
+body: |2-
+  Today a note shows its subscribees unasked, and its subscribers only
+  when asked. Recommended: either direction, so that someone's fork of
+  your note shows without your asking, which was the point.
+contains:
+- ddde353d-8408-420f-be3a-0cb336d458ae
+subscribesTo:
+- 254460d0-86db-452d-9893-01b53591f077
+overrides:
+- 254460d0-86db-452d-9893-01b53591f077

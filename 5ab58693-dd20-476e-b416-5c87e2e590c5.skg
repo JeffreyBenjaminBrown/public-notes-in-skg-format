@@ -1,0 +1,13 @@
+title: '? Should we bias Top toward reading, more than the others?'
+pid: 5ab58693-dd20-476e-b416-5c87e2e590c5
+body: |2-
+  This seems like it would fall out of a marginal cost analysis.
+  If writing costs 10x as much as reading regardless of model,
+  and a given model costs 5x as much as the others,
+  my intuition is that that model should have a higher reading/writing ratio
+  than the others. But I haven't worked through the math.
+  The idea of the mostly silent powerful speaker is sexy.
+  But of course reading without writing accomplishes nothing;
+  maybe this whole idea is ill-posed.
+  (Also the idea of a coder who is biased toward writing over reading
+  seems likely to result in verbose, inelegant code.)

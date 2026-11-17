@@ -1,0 +1,26 @@
+title: the picture
+pid: dcab75c6-d7fc-476d-be68-6344223e8c9f
+body: |2-
+  #+begin_example
+    - (author: me) A
+    -- "authors who fork it or its contentward descendents" // call this F
+    --- (you) A
+    --- (author: X) B
+    --- boring authors // this is not fixed structure; it is an example of text I might write as a user
+    ---- (Y) C // This is the grandchild it is because X forked B, a contentward descendent of A. Skg doesn't have to understand that, though; I just arrange F so that it's true.
+    --- hidden authors // this is user-supplied text
+    ---- (Z) C
+    -- its forks
+    --- (you) A
+    -- B
+    --- its forks
+    ---- (X) B
+    --- C
+    ---- its forks
+    ----- "by" <boring authors> // the by is fixed, system-font; the <boring authors> is whatever the user wrote under F
+    ------ (Y) C
+    ----- "by" <hidden authors>
+    ------ (Z) C
+    --- E
+    nobody forked this one
+  #+end_example

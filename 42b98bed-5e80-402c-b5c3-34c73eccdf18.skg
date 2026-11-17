@@ -1,0 +1,8 @@
+title: Before closing a buffer with watched content
+pid: 42b98bed-5e80-402c-b5c3-34c73eccdf18
+body: |2-
+  the user should be asked whether to mark watched nodes processed,
+  and whether to remove 'needs' edges.
+  One should probably only remove a 'needs' edge if there will remain
+  some kind of connection from the needer (or a contains-ancestor of it)
+  to the needed (or a contains-ancestor of it).

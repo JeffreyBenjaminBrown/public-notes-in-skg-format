@@ -1,0 +1,5 @@
+title: unfolding containerward ancestries should also follow both directions of mirroring
+pid: 90d638e3-8db3-4032-afeb-f1509e74ccba
+body: |2-
+  To avoid infinite loops, a mirir should never be unfolded if it would be redundant
+  to an unfolded ancestor.

@@ -1,0 +1,34 @@
+title: offer to cancel save so user can mark subscriptions consumed
+pid: 4533a5ef-2d02-49c2-8fbd-addcc5d0d71e
+body: |2-
+  Suppose I subscribe to your note N with my note N'.
+  When I try to close a view that includes N',
+  if skg finds that N' does not indicate that I have fully read contentward
+  N as of its latest commit, skg says "Before closing,
+  would you like to mark 'processed' any of the subscribees in this view?
+  (Press ? for details.)'
+  If I press ? it takes me to the relevant branch of COMMANDS.org.
+
+  When I mark a subscribee 'processed', I am indicating that I have read not just
+  its content, but all of its contentward descendents.
+  This is indicated by the commit hash that contains N.
+  (This presumes that N is in a graph with no uncommitted changes.)
+
+  The subscribee herald already indicates whether it has top-level data
+  that I have not integrated into my graph.
+  The value of this new proposed mark is to allow me to see
+  that there are unprocessed chnages deeper in the contentward direction under the subscribee.
+  (Note that unintegrated and unprocessed are distinct.
+  Unprocessed here is ajudgment only the user can make,
+  whereas unintegrated is something objectively measurable in the graph.)
+
+  Suppose you have X, Y and Z where X contains Y and Y contains Z,
+  and I subscribe to X with X' and Z with Z'.
+  If I mark that my Z' has consumed your Z as of your commit 2,
+  and my X' has consumed your X as of commit 1,
+  that data is consistent.
+  But if I after that mark that my X' has consumed your X as of your commit 3,
+  that data would be inconsistent -- how can I have read all of X through commit 3,
+  if I've only read Z through commit 2?
+  Skg should perhaps offer to update to commit 3
+  the commit at which my Z' marks your Z consumed.

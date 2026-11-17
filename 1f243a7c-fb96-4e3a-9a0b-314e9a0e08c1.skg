@@ -1,0 +1,11 @@
+title: the idea
+pid: 1f243a7c-fb96-4e3a-9a0b-314e9a0e08c1
+body: |2-
+  Wherever an editable node is displayed, if it has nonempty subscribees,
+  those should be shown editable too (that is, with their contentward forest)
+  unless they are repeats (some other editable viewnode in the buffer
+  has the same graphnode id).
+
+  If an editable has nonempty subscribers, those are shown too, the same way.
+  (Why? This way if someone responds to your node by forking it and
+  adding content to the fork, you'll see that, even though you don't subscribe.)

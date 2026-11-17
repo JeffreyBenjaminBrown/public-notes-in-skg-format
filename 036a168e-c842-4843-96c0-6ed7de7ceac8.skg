@@ -1,0 +1,13 @@
+title: Still show, under a forker, what it cut from your note?
+pid: 036a168e-c842-4843-96c0-6ed7de7ceac8
+body: |2-
+  You said yes to this before forkers became editable. The rewrite
+  first dropped it, as the forker's own business; I put it back, since
+  you have not withdrawn it. Recommended: keep it, write-protected,
+  when nonempty.
+contains:
+- 447c36d2-f1a7-4b86-8dc3-20edcfd0af53
+subscribesTo:
+- 517d3600-5fc5-489a-925b-1d2261d4d369
+overrides:
+- 517d3600-5fc5-489a-925b-1d2261d4d369

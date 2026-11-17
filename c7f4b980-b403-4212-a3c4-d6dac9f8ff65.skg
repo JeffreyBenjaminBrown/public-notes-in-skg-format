@@ -1,0 +1,9 @@
+title: almost, but the viewer's should be special
+pid: c7f4b980-b403-4212-a3c4-d6dac9f8ff65
+body: |2-
+  The content of the viewer's fork should not be foldered like the others.
+  It will work like the subscriber and overrider used to:
+  You always by default see your own fork,
+  and you can move the content of forks-as-such of it out of them
+  and into the rest of your graph, thereby hiding that content
+  in the fork-as-such.

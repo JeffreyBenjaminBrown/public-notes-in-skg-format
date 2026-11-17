@@ -1,0 +1,16 @@
+title: 'A note''s mirrors: every note joined to it by forks, in either direction, however far?'
+pid: 982cc5d3-94d5-4b80-8e64-bd3981bd583c
+body: |2-
+  #+begin_example
+    a  <- b forks a
+    b  <- c forks b
+    c's mirrors: c, b, a; and any other fork of a or b
+  #+end_example
+  Recommended: yes. Only direct forks would leave a fork of a fork out of
+  its original's place.
+contains:
+- a2737443-c68d-49a7-85ef-be8cbfb2ce7c
+subscribesTo:
+- e97f0afb-e238-4e14-ac8f-00e5459704a8
+overrides:
+- e97f0afb-e238-4e14-ac8f-00e5459704a8

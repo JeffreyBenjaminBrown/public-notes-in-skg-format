@@ -1,0 +1,14 @@
+title: why it might
+pid: 4a072727-53af-4041-b35d-ca2c7ee8059b
+body: |2-
+  Each buffer can have a point of view equal to any author of any node
+  forked in that view. Where a fork is displayed,
+  it is displayed according to that point of view.
+  If my list of skgrepos is (my X, my Y, your X, your Y)
+  then a node only in my repo Y and your repo X shows as in my Y,
+  one only in your X and your Y shows to me as in your X, etc.
+  But regardless of whose view is being used,
+  all the mirrors are visible at once, so override is unimportant.
+
+  This should not lead to an explosion in the buffer size,
+  because repeats are truncated, write-protected.

@@ -1,0 +1,5 @@
+title: Let's make these part of the skg codebase itself, at tools/team-processing/,
+pid: c978fd99-7dc8-4673-919a-abfc12250a9b
+body: |2-
+  data/claude/pacer/ (the pace anchor and log) and data/claude/spending/
+  data/claude/team/ports, which maps each specialist to its port and home note

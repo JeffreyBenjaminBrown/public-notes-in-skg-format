@@ -1,0 +1,10 @@
+title: 'After we migrate: the old-format refusal and both migration tools go, about 245 server lines and 1,315 more.'
+pid: 255f314d-6563-414b-835b-94da62c01858
+body: |2-
+  Nothing asked; I do it once both of us have migrated.
+contains:
+- 8e856ab4-92a8-43ad-80c8-3a1374f2c987
+subscribesTo:
+- b612a816-ec30-4185-826a-01f28ea1c4a3
+overrides:
+- b612a816-ec30-4185-826a-01f28ea1c4a3

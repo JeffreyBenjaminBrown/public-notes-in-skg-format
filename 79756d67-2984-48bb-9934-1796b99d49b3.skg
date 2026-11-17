@@ -1,0 +1,9 @@
+title: Record which commit you last completely read of another's node.
+pid: 79756d67-2984-48bb-9934-1796b99d49b3
+body: |2-
+  Each time you read someone's node, esp. forks but maybe all of them,
+  you should be prompted: "Did you read <fork> contentward completely?"
+  If answer yes, record the commit at which you so read it.
+  Then, at next render, if there is new content, something informs you,
+  like the "loaded links" herald (i.e. the x in an "x/yL" herald,
+  for integers x and y and character literal L).

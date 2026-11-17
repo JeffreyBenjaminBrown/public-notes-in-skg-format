@@ -1,0 +1,8 @@
+title: Did the fork simplification get complicated?
+pid: cf97e711-040e-4d54-bc6f-957de4b55c3a
+body: |2-
+  I realize now that if a forks b, then b will show under a's forks,
+  and then a will show under b's forks. That's silly.
+  Since forking is now transitive, we don't need to restate them like that.
+  Nothing in a forks folder should itself contain a forks folder,
+  unless the user specifically requests one there.

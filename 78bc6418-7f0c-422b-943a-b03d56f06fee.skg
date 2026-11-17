@@ -1,0 +1,10 @@
+title: TODO that should hide it
+pid: 78bc6418-7f0c-422b-943a-b03d56f06fee
+body: |2-
+  'its forks' can include a 'hidden' folder,
+  which would be for things that fork it but it hides.
+  It can't hide something it forks, but it can hide something that forks it.
+  The hidden folder would say 'it hides some other forkers',
+  and is always drawn, but drawn write-protected (empty) unless the user
+  asks to see. (That's in case someone gets famous, to prevent their view
+  from exploding with admirers.)

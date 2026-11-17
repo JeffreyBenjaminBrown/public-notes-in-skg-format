@@ -1,0 +1,20 @@
+title: represent the action subgraph using ordinary skg
+pid: 85005797-229e-4d2c-b84d-a21f75004877
+body: |2-
+  We should have reversible relationships for this.
+  A node is labeled "<a> helps <b>".
+  Its body and content can explain what it means.
+  It has a special "relation" (relationship template) tag.
+  So consider:
+  ```
+    * <a> helps <b>
+    Optional body text,
+    <a> advances the cause of <b>, should be done before <b>, bla bla.
+    ** << Its properties. >>
+    *** relation
+    * peace
+    ** These [[help]] it. // here "help" is a hyperlink to the relation
+    *** humility
+    *** love
+    *** gratitude
+  ```
