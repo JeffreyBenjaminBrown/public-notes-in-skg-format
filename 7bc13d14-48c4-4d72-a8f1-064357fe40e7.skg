@@ -3,6 +3,10 @@ pid: 7bc13d14-48c4-4d72-a8f1-064357fe40e7
 body: |2-
   I think this is done.
 contains:
+- 8d7685f4-d667-4a26-abbf-67d7a6547167
+- b707cf64-0510-4f0c-956b-02b36c731a52
+- 0d688f71-e7b0-4dac-b62e-16f1f53edd55
+- 16efd0f1-398f-495f-b786-dfe592f3e79a
 - 236f0e45-4d75-4e3f-822f-242af061c99e
 - e6495dd3-27b9-44e5-87ec-9dc5e67f5f96
 - dab22aa6-e43f-4bf4-9eb8-05558e590670
