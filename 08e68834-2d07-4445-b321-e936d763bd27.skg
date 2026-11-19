@@ -8,7 +8,5 @@ body: |2-
   Recommended: yes, as your example says.
 contains:
 - cc18d820-9878-4929-990c-9e8f20de6d24
-subscribesTo:
-- 7a54b646-554f-4566-8eff-be58b9e4f606
-overrides:
+forks:
 - 7a54b646-554f-4566-8eff-be58b9e4f606

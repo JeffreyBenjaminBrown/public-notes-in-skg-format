@@ -4,7 +4,5 @@ body: |2-
   Vic's messages to Jeff, newest first.
 contains:
 - 124fb48b-2117-4a87-802e-b10dc9b0e6b2
-subscribesTo:
-- bfb903f3-7c82-44f0-9ce2-5fc3f4479747
-overrides:
+forks:
 - bfb903f3-7c82-44f0-9ce2-5fc3f4479747

@@ -7,7 +7,5 @@ body: |2-
   'its forks'. Recommended: these names.
 contains:
 - 7328ba5c-a5ef-462d-9564-9429d1665479
-subscribesTo:
-- de2e095a-36e0-4fa1-b530-0a629dd07d55
-overrides:
+forks:
 - de2e095a-36e0-4fa1-b530-0a629dd07d55

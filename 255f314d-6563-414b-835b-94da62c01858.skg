@@ -4,7 +4,5 @@ body: |2-
   Nothing asked; I do it once both of us have migrated.
 contains:
 - 8e856ab4-92a8-43ad-80c8-3a1374f2c987
-subscribesTo:
-- b612a816-ec30-4185-826a-01f28ea1c4a3
-overrides:
+forks:
 - b612a816-ec30-4185-826a-01f28ea1c4a3

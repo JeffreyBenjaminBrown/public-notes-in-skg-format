@@ -4,9 +4,7 @@ contains:
 - 15d469b0-3801-42fc-9bd6-a03d3f11e437
 - 77e13f37-afc3-45ca-9603-48cf36da1cb7
 - f2a4a4b0-b218-4b72-9d4d-abb0a574ed99
-subscribesTo:
+forks:
 - 9ea7da6a-f4a0-4a4c-8bc9-a1c8a457f861
-hidesFromSubs:
+hides:
 - 13811a0f-e8f4-4251-a827-5e69e2a390c2
-overrides:
-- 9ea7da6a-f4a0-4a4c-8bc9-a1c8a457f861

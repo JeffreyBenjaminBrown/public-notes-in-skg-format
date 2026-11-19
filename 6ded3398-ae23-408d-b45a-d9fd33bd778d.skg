@@ -9,7 +9,5 @@ body: |2-
   member that claims nothing that way.
 contains:
 - 19d530e6-6529-46ca-9849-82132ea1a607
-subscribesTo:
-- 7468222e-7171-4937-8230-e53cb3a21f9b
-overrides:
+forks:
 - 7468222e-7171-4937-8230-e53cb3a21f9b

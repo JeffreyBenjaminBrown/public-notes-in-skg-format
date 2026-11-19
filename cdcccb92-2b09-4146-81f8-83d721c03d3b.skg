@@ -10,7 +10,5 @@ body: |2-
   tool is yours to run. Recommended: yes, all at once.
 contains:
 - b60ddddb-03a5-49a0-98c8-c6252eab4208
-subscribesTo:
-- efd3c45f-ad95-4c94-a53a-be7e85b471ac
-overrides:
+forks:
 - efd3c45f-ad95-4c94-a53a-be7e85b471ac

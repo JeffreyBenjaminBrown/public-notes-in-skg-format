@@ -16,7 +16,5 @@ body: |2-
   If you do not answer: built this way.
 contains:
 - bb7e7b6e-8211-432a-a748-b2650088c82f
-subscribesTo:
-- a9c5bc78-84c0-463a-85fb-81502c63ee13
-overrides:
+forks:
 - a9c5bc78-84c0-463a-85fb-81502c63ee13

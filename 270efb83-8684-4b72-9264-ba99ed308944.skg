@@ -18,7 +18,5 @@ body: |2-
   forkers inside a folder of forkees.
 contains:
 - d8cd4b53-8a6d-40f8-8e1c-1ce4e433e693
-subscribesTo:
-- 55e079ef-edb3-4e37-95b8-a8dbb6f1c33c
-overrides:
+forks:
 - 55e079ef-edb3-4e37-95b8-a8dbb6f1c33c

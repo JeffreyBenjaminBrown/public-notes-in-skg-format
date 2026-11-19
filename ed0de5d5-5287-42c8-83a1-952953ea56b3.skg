@@ -7,7 +7,5 @@ body: |2-
   key too. Recommended: yes, now, while everything is being renamed.
 contains:
 - 551aba73-5951-4d54-a7bc-30ba608fd8ab
-subscribesTo:
-- 6e19d267-356c-4389-b1a7-4707fb933f35
-overrides:
+forks:
 - 6e19d267-356c-4389-b1a7-4707fb933f35

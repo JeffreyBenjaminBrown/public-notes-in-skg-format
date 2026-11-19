@@ -13,7 +13,5 @@ body: |2-
   still show Tracy's view of it.
 contains:
 - 61069ffc-486b-474d-97e6-8de87517648d
-subscribesTo:
-- 808e4ad2-2397-4f32-bb5b-10510a0b8cf7
-overrides:
+forks:
 - 808e4ad2-2397-4f32-bb5b-10510a0b8cf7

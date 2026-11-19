@@ -7,7 +7,5 @@ body: |2-
   If you do not answer: listed twice.
 contains:
 - e16d4871-e4d4-404a-8577-763bef23ae78
-subscribesTo:
-- c9af9ac0-6f88-4cf7-8aa3-98755c2bae5c
-overrides:
+forks:
 - c9af9ac0-6f88-4cf7-8aa3-98755c2bae5c

@@ -10,7 +10,5 @@ body: |2-
   public notes for what you return to.
 contains:
 - 25479f36-e14e-4285-9010-23cb3772c0c5
-subscribesTo:
-- 12c6e3ab-f99b-44cb-a93e-0981c86f36fe
-overrides:
+forks:
 - 12c6e3ab-f99b-44cb-a93e-0981c86f36fe

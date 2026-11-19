@@ -8,7 +8,5 @@ body: |2-
   answer, it stays as it is.
 contains:
 - 7d56fbd5-c9bf-4e65-af5a-fcb7b250aa04
-subscribesTo:
-- 5c779a91-bb97-4ec2-9440-6193e0096d44
-overrides:
+forks:
 - 5c779a91-bb97-4ec2-9440-6193e0096d44

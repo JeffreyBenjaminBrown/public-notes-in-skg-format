@@ -10,7 +10,5 @@ body: |2-
   unless you want that.
 contains:
 - fbbd6603-df92-4c74-a432-012d15d945b6
-subscribesTo:
-- 7db8080e-205d-49f6-8a54-c7531540f0e3
-overrides:
+forks:
 - 7db8080e-205d-49f6-8a54-c7531540f0e3

@@ -6,7 +6,5 @@ body: |2-
   forks; renaming it is easy now and harder later.
 contains:
 - f885eace-de4a-4a65-8aea-1c8c8362c238
-subscribesTo:
-- 4f83e11e-948f-45bb-8668-9fa0c5f39ecc
-overrides:
+forks:
 - 4f83e11e-948f-45bb-8668-9fa0c5f39ecc

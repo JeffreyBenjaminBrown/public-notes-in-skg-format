@@ -15,7 +15,5 @@ contains:
 - f01a8c7b-cefd-4c13-a8fb-b87c2c23fab8
 - 220bed9d-76fc-4476-8f8f-511c2f64c0c4
 - 36abe98c-6dab-425c-95a1-d9a3a0ade875
-subscribesTo:
-- fe686f62-bc6f-440d-964b-93ed426e0737
-overrides:
+forks:
 - fe686f62-bc6f-440d-964b-93ed426e0737

@@ -12,7 +12,5 @@ body: |2-
   config.
 contains:
 - 630b7034-5295-4c73-8b68-9bcb5b9a4175
-subscribesTo:
-- 7c1acb03-9fb3-4ec3-b762-f88f3a8af977
-overrides:
+forks:
 - 7c1acb03-9fb3-4ec3-b762-f88f3a8af977

@@ -5,7 +5,5 @@ body: |2-
   If you do not answer: built this way.
 contains:
 - e1c0c0ea-ed77-47f5-97f2-e887576b490f
-subscribesTo:
-- 5a2d910f-ad6a-45e1-84dd-b18903775202
-overrides:
+forks:
 - 5a2d910f-ad6a-45e1-84dd-b18903775202

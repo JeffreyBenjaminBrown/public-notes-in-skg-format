@@ -6,7 +6,5 @@ body: |2-
   be examined. If you do not answer, it is taken for a fold, and nothing is built.
 contains:
 - 9ea02390-c218-4280-a5d5-bf3ea9a8317c
-subscribesTo:
-- ef56e0e2-3992-4121-85cd-562be0894b9a
-overrides:
+forks:
 - ef56e0e2-3992-4121-85cd-562be0894b9a

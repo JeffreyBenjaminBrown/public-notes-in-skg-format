@@ -6,7 +6,5 @@ body: |2-
   forkers").
 contains:
 - 3db48efc-2b4b-4f17-8c8a-dfa586f35701
-subscribesTo:
-- f52fe20d-b94b-496d-a59d-70176e73087c
-overrides:
+forks:
 - f52fe20d-b94b-496d-a59d-70176e73087c

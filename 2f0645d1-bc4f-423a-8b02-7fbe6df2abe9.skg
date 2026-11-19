@@ -14,7 +14,5 @@ body: |2-
   forks, its hides are the other note's business.
 contains:
 - d67be422-a964-4f44-a38a-a9faf2454262
-subscribesTo:
-- db502fe7-c8d0-43f6-98aa-aadec5027db4
-overrides:
+forks:
 - db502fe7-c8d0-43f6-98aa-aadec5027db4

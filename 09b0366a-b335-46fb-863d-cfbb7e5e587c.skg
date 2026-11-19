@@ -27,7 +27,5 @@ body: |2-
   before these plans.
 contains:
 - 79ebdd4f-a8e7-443b-bc66-5e7beb378821
-subscribesTo:
-- fc6d3860-d340-4bb2-b86b-d26a0fc25c74
-overrides:
+forks:
 - fc6d3860-d340-4bb2-b86b-d26a0fc25c74

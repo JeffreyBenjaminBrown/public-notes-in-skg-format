@@ -6,7 +6,5 @@ body: |2-
   the fork shows it again; widening the restriction hides it once more.
 contains:
 - b1bd236c-60f4-46ad-b37c-645706a4f58b
-subscribesTo:
-- e4a251a9-a25b-4480-9971-681d6674dc72
-overrides:
+forks:
 - e4a251a9-a25b-4480-9971-681d6674dc72

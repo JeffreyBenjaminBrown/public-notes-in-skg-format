@@ -13,7 +13,5 @@ body: |2-
   message naming Tracy's x.
 contains:
 - 817406cc-0152-45e8-8585-1deef7c61f9c
-subscribesTo:
-- 958918e7-496e-4f64-949b-543cc33cfe0a
-overrides:
+forks:
 - 958918e7-496e-4f64-949b-543cc33cfe0a

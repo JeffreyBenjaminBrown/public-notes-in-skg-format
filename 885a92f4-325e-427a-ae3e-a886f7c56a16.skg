@@ -6,7 +6,5 @@ body: |2-
   so that every member of the folder counts alike.
 contains:
 - 0910e20d-1301-4a2e-bf52-02c6d4662f55
-subscribesTo:
-- 5f6130d6-9691-4384-aa76-34e132512b74
-overrides:
+forks:
 - 5f6130d6-9691-4384-aa76-34e132512b74

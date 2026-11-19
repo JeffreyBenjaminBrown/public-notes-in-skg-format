@@ -10,7 +10,5 @@ body: |2-
   is what I would build there. It waits for your word to be planned.
 contains:
 - 551fd5d1-0259-4597-a272-557606e75afc
-subscribesTo:
-- e212b500-9373-45b5-9927-3a03e5f8d9f0
-overrides:
+forks:
 - e212b500-9373-45b5-9927-3a03e5f8d9f0

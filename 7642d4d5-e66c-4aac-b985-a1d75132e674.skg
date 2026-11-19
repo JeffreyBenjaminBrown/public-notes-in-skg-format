@@ -5,9 +5,9 @@ contains:
 - ce46d95f-bdd8-476b-9c5d-54b8a53b12a8
 - 8aaa93df-31d9-495a-90a4-126334d18c41
 - bb2ae118-1759-4ee1-91c3-7339452f5d01
-subscribesTo:
+forks:
 - 53b75bb1-8c04-42c9-8aaa-d4d8442b0e9a
-hidesFromSubs:
+hides:
 - c7494976-d768-49a2-a7a7-01a81bf3d38f
 - 9ea7da6a-f4a0-4a4c-8bc9-a1c8a457f861
 - 12c6e3ab-f99b-44cb-a93e-0981c86f36fe
@@ -31,5 +31,3 @@ hidesFromSubs:
 - 0d688f71-e7b0-4dac-b62e-16f1f53edd55
 - b707cf64-0510-4f0c-956b-02b36c731a52
 - 8d7685f4-d667-4a26-abbf-67d7a6547167
-overrides:
-- 53b75bb1-8c04-42c9-8aaa-d4d8442b0e9a

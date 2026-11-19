@@ -4,9 +4,9 @@ body: |2-
   The plan is TODO/every-mirror/2_plan.org; you need not read it.
   Those I also asked under your notes are the same notes here, so
   answer in either place. One more is closed, and says why.
-subscribesTo:
+forks:
 - 1e5b6a46-023a-4657-9052-982328a43cca
-hidesFromSubs:
+hides:
 - 063d6356-3e5c-4ffa-a3cd-94385cc93512
 - 142ca393-f0fa-4889-9a71-538ea94ad73d
 - 5a2d910f-ad6a-45e1-84dd-b18903775202
@@ -18,5 +18,3 @@ hidesFromSubs:
 - 99ec648d-a5b6-4268-8a79-1da65e7b695e
 - c9af9ac0-6f88-4cf7-8aa3-98755c2bae5c
 - fe686f62-bc6f-440d-964b-93ed426e0737
-overrides:
-- 1e5b6a46-023a-4657-9052-982328a43cca

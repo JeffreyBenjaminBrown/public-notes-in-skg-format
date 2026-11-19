@@ -16,7 +16,5 @@ body: |2-
   you dropped z.
 contains:
 - f9055691-8161-44cd-89d0-d5b522076c6b
-subscribesTo:
-- e2b57607-c93a-427b-aab9-04cd5d81f63e
-overrides:
+forks:
 - e2b57607-c93a-427b-aab9-04cd5d81f63e

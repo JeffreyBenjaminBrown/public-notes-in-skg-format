@@ -14,7 +14,5 @@ body: |2-
   shows again under your x.
 contains:
 - 51e58339-a5a0-48a5-85b8-5196b518cc54
-subscribesTo:
-- 422ea459-6276-41d4-bb96-89db41c53396
-overrides:
+forks:
 - 422ea459-6276-41d4-bb96-89db41c53396

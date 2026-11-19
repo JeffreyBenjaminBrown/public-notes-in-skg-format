@@ -5,7 +5,5 @@ body: |2-
   more. So a member drawn write-protected before this is built stays so
   until C-c s e on your note, or on it, or until you reopen the view.
   If you do not answer: built this way.
-subscribesTo:
-- 142ca393-f0fa-4889-9a71-538ea94ad73d
-overrides:
+forks:
 - 142ca393-f0fa-4889-9a71-538ea94ad73d

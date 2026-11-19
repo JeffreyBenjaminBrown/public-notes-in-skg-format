@@ -12,7 +12,5 @@ body: |2-
   spent without him.
 contains:
 - ab4bee23-3fa3-4a72-a912-33ce05e3a809
-subscribesTo:
-- 13aeeb66-e481-4278-8111-0379c2c4a26f
-overrides:
+forks:
 - 13aeeb66-e481-4278-8111-0379c2c4a26f

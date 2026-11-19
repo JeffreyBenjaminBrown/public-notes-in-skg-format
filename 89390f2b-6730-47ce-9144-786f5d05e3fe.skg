@@ -11,7 +11,5 @@ contains:
 - 605065e1-f68d-4403-aa0f-78b043ee4edb
 - 47402811-b395-46d2-8801-050103b5d367
 - 712e0892-223b-4bdb-9e62-034b1b183d4c
-subscribesTo:
-- 16efd0f1-398f-495f-b786-dfe592f3e79a
-overrides:
+forks:
 - 16efd0f1-398f-495f-b786-dfe592f3e79a

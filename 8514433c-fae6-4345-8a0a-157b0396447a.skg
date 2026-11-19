@@ -29,7 +29,7 @@ body: |2-
   I'm interested if you do.
 contains:
 - 0ee97391-e0f5-4f78-a4bc-ffb9e138b859
-subscribesTo:
+forks:
 - c457e6c5-274e-4094-a9c1-a2e6243fd317
-hidesFromSubs:
+hides:
 - d44454b4-b556-4db5-9d5d-4ace34ee2c71

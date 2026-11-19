@@ -5,7 +5,5 @@ body: |2-
   other two follow the graph and your config.
 contains:
 - df376f81-c049-4943-9382-3450ee2f57ea
-subscribesTo:
-- 87c4a3fc-0757-4ec3-87a3-4f6af2dc3a14
-overrides:
+forks:
 - 87c4a3fc-0757-4ec3-87a3-4f6af2dc3a14

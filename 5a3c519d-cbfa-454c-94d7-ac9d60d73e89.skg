@@ -17,7 +17,5 @@ body: |2-
   Fixed: the forkee step resolves them too; the save hides nothing.
 contains:
 - 12037a77-bf8a-469d-8f89-d08b970f171d
-subscribesTo:
-- 0ec62d81-4da4-47f6-a512-ec861919ab78
-overrides:
+forks:
 - 0ec62d81-4da4-47f6-a512-ec861919ab78

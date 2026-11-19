@@ -16,7 +16,5 @@ body: |2-
   forks your note; 'bKb', both.
 contains:
 - 78bc6418-7f0c-422b-943a-b03d56f06fee
-subscribesTo:
-- 45a497ae-f77e-40dd-b9d0-33d36f2cb52d
-overrides:
+forks:
 - 45a497ae-f77e-40dd-b9d0-33d36f2cb52d

@@ -7,7 +7,5 @@ body: |2-
   report arrives.
 contains:
 - 7f27641f-82f9-4503-921b-95d5fcab0f6f
-subscribesTo:
-- 0d448661-64dd-44c4-a38e-09bfcc9b7196
-overrides:
+forks:
 - 0d448661-64dd-44c4-a38e-09bfcc9b7196

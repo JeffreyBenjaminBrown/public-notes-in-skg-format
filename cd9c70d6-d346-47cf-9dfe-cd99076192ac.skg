@@ -13,7 +13,5 @@ body: |2-
 contains:
 - ade45f7a-af2a-4ed7-9c92-e7e0106af005
 - 197ac133-e4d5-406d-abcc-6bd62a4a6566
-subscribesTo:
-- 625010d4-0da0-4fa1-a29b-7d5587b7fa42
-overrides:
+forks:
 - 625010d4-0da0-4fa1-a29b-7d5587b7fa42

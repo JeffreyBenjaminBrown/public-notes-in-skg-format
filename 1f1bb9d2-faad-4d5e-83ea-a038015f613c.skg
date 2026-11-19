@@ -23,7 +23,5 @@ contains:
 - 7468222e-7171-4937-8230-e53cb3a21f9b
 - 5f6130d6-9691-4384-aa76-34e132512b74
 - b41e6242-7264-4953-a0d5-3ce3c2b0afc7
-subscribesTo:
-- d9feefe4-67d5-4a24-b853-53fddcf79d55
-overrides:
+forks:
 - d9feefe4-67d5-4a24-b853-53fddcf79d55

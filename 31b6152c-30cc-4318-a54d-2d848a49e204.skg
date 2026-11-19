@@ -30,7 +30,5 @@ body: |2-
   stay as they are.
 contains:
 - ca55ca94-bf83-4efa-915b-130ee11e874f
-subscribesTo:
-- 635b13b9-158f-49b3-9133-6a5d36865219
-overrides:
+forks:
 - 635b13b9-158f-49b3-9133-6a5d36865219

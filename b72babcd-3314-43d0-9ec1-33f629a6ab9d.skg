@@ -16,7 +16,5 @@ contains:
 - 0600c6e3-accb-4107-ae12-2440715dde81
 - 6fcd20b6-3f85-4b3d-9acc-c2a4fff76b50
 - ada4f171-14a4-4b73-9194-46b1c9ad15b9
-subscribesTo:
-- 712e0892-223b-4bdb-9e62-034b1b183d4c
-overrides:
+forks:
 - 712e0892-223b-4bdb-9e62-034b1b183d4c

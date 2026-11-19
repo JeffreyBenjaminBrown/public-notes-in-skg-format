@@ -6,7 +6,5 @@ body: |2-
   write-protected, among the mutuals under the forkers.
 contains:
 - bbb031ac-e0a1-40ec-97d4-d4d48ff3f049
-subscribesTo:
-- 5950a4c2-16ed-4b77-9487-407be2a40f5e
-overrides:
+forks:
 - 5950a4c2-16ed-4b77-9487-407be2a40f5e

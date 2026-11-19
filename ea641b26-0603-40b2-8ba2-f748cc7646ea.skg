@@ -7,7 +7,5 @@ body: |2-
   If you do not answer, it stays on.
 contains:
 - b343dfcd-98a7-428c-a3b4-dc660b799ed6
-subscribesTo:
-- 8a89562e-ba36-4cd9-8080-e9d8f16d3b42
-overrides:
+forks:
 - 8a89562e-ba36-4cd9-8080-e9d8f16d3b42

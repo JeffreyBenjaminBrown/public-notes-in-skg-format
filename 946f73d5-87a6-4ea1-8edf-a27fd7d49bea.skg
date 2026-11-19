@@ -6,7 +6,5 @@ body: |2-
   Recommended: yes.
 contains:
 - 2648e1aa-34c8-4048-82cb-6f3e2ded5618
-subscribesTo:
-- 48ba5c74-1cf3-4681-ac8d-cba5f7d6e01e
-overrides:
+forks:
 - 48ba5c74-1cf3-4681-ac8d-cba5f7d6e01e

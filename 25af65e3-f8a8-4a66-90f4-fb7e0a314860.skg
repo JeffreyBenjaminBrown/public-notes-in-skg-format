@@ -6,7 +6,5 @@ body: |2-
   Recommended: yes, as one folder, to match the views.
 contains:
 - 919c88d6-cca1-4f92-a594-b1c5429ba5b6
-subscribesTo:
-- c9da209b-6d0d-4fba-ba7b-3e4f98471fbf
-overrides:
+forks:
 - c9da209b-6d0d-4fba-ba7b-3e4f98471fbf

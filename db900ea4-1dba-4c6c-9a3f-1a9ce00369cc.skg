@@ -6,7 +6,5 @@ body: |2-
   If you do not answer: nothing is built.
 contains:
 - 81320ace-c948-447b-b979-25cb74115a33
-subscribesTo:
-- b41e6242-7264-4953-a0d5-3ce3c2b0afc7
-overrides:
+forks:
 - b41e6242-7264-4953-a0d5-3ce3c2b0afc7

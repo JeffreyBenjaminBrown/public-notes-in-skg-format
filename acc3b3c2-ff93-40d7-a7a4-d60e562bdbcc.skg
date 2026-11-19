@@ -9,7 +9,5 @@ body: |2-
   this if you would rather I ran it.
 contains:
 - 2152237d-f018-4770-909c-599ba72c73d0
-subscribesTo:
-- 94b91fe9-0464-43d4-9d75-ca9c69a2d8e5
-overrides:
+forks:
 - 94b91fe9-0464-43d4-9d75-ca9c69a2d8e5

@@ -7,7 +7,5 @@ body: |2-
   when nonempty.
 contains:
 - 447c36d2-f1a7-4b86-8dc3-20edcfd0af53
-subscribesTo:
-- 517d3600-5fc5-489a-925b-1d2261d4d369
-overrides:
+forks:
 - 517d3600-5fc5-489a-925b-1d2261d4d369

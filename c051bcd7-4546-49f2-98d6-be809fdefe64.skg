@@ -17,7 +17,5 @@ body: |2-
   the private one still shows the public one.
 contains:
 - 3cc49042-5ac8-4f5e-b264-84f1cebd80b7
-subscribesTo:
-- 43b59dfc-b4fa-4573-a82c-b6cadeca4065
-overrides:
+forks:
 - 43b59dfc-b4fa-4573-a82c-b6cadeca4065

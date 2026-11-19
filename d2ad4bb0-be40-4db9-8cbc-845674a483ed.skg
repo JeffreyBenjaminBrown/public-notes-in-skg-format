@@ -7,7 +7,5 @@ body: |2-
   from a subscribee under a foreign node.
 contains:
 - de1b327f-cd72-4105-9d22-eeaf184bc1fd
-subscribesTo:
-- c0f56c50-e507-4336-892a-8cb8ed58446f
-overrides:
+forks:
 - c0f56c50-e507-4336-892a-8cb8ed58446f

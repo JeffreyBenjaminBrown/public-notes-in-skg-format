@@ -10,7 +10,5 @@ body: |2-
   its original's place.
 contains:
 - a2737443-c68d-49a7-85ef-be8cbfb2ce7c
-subscribesTo:
-- e97f0afb-e238-4e14-ac8f-00e5459704a8
-overrides:
+forks:
 - e97f0afb-e238-4e14-ac8f-00e5459704a8

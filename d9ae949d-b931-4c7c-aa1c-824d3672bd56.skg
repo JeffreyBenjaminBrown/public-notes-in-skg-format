@@ -16,7 +16,5 @@ body: |2-
   their fields.
 contains:
 - 2520fa93-f383-4422-b219-799b3432f7af
-subscribesTo:
-- a48fdcd4-d51b-4d76-8952-13c04be4325f
-overrides:
+forks:
 - a48fdcd4-d51b-4d76-8952-13c04be4325f

@@ -6,7 +6,5 @@ body: |2-
   your note shows without your asking, which was the point.
 contains:
 - ddde353d-8408-420f-be3a-0cb336d458ae
-subscribesTo:
-- 254460d0-86db-452d-9893-01b53591f077
-overrides:
+forks:
 - 254460d0-86db-452d-9893-01b53591f077
