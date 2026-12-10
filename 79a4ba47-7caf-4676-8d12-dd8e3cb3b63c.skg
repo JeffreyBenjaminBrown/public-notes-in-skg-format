@@ -1,0 +1,16 @@
+title: WAITING may a public fork show a private original's later text?
+pid: 79a4ba47-7caf-4676-8d12-dd8e3cb3b63c
+body: |2-
+  A public fork of a private note of yours would follow the private
+  note's later edits. I would show those in your own views, where
+  the restriction lets you see both notes, and never in an export
+  or a vault, which would use the fork's own copy. Otherwise a
+  later private edit could be published through the public fork.
+  Would that suit you?
+forks:
+- 519c581a-1092-4ecd-86fb-3bc648fe16c0
+attribution:
+  original: 519c581a-1092-4ecd-86fb-3bc648fe16c0
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: f2b1cc763072a579062fd454d2019090736b87b0

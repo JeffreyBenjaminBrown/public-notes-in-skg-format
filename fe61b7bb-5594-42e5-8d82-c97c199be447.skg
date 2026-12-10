@@ -1,0 +1,22 @@
+title: SETTLED the empty forker
+pid: fe61b7bb-5594-42e5-8d82-c97c199be447
+body: |2-
+  You asked for 'fork-unprocessed': a command that would make a
+  forker containing nothing and hiding nothing, so that every child
+  of the forkee stood under it as unintegrated. Two questions.
+  - It would be small, and would need nothing else on this page.
+    Would you want it built now?
+  - Its name. The docs have said "unintegrated" for such content,
+    and "processed" for the diff view's marks. I would call it
+    'fork-empty' or 'fork-unintegrated'. Which?
+  You answered: 'fork-empty' is good. I took that as a yes to
+  building it now, and an agent started on it on 2026-11-26.
+contains:
+- c3e60169-651d-425c-ac98-1a1f611d595f
+forks:
+- 8eecddfd-84dd-41b1-9cfb-80fa5d7a72b8
+attribution:
+  original: 8eecddfd-84dd-41b1-9cfb-80fa5d7a72b8
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 97bea2d348acb0544d3d52e6966a7e5f32f6a14b

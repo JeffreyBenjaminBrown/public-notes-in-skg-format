@@ -1,0 +1,7 @@
+title: Every hide folder should begin pruned.
+pid: e62bdb01-e4ce-4573-856f-5ae60a111bc8
+body: |2-
+  Rather than '_ hides these', just show '_ hides some', with no cildren.
+  (The _ might be <c>, <b> or <a> under different conditions, I think.)
+  The user can delete that viewnode without changing the graph.
+  Or they can replace it with a view that includes contents.

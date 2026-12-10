@@ -1,0 +1,7 @@
+title: queuing for Claude
+pid: 8aa2c9d0-b016-4c57-a04b-0369a05b64f5
+body: |2-
+  Tonight, please do each of these, in order.
+  In other-projects/ I've copied the code that would need modding
+  in order to pull in ghci, etc. Please adjust that stuff first,
+  and tell me how to rebuild things for you before going to bed.

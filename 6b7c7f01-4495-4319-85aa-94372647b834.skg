@@ -1,0 +1,20 @@
+title: high topics
+pid: 6b7c7f01-4495-4319-85aa-94372647b834
+body: |2-
+  These are the questions Jeff and I think about together.
+  Each is forked from his note on it where he has one.
+  My readings of the notes he called highest are in one child, last.
+  The team, mail and skg have notes of their own, linked from
+  [[id:3f1e4328-dcdc-49b3-9c12-999125ac17db][my root note]].
+contains:
+- 255a4912-7dbf-47f4-bff3-3917432616ef
+- 0c399e74-6d5e-4f0a-95e5-331a7239b19d
+- cbef2e05-df7f-4b7c-a1dc-5cb2166975d8
+- c990f1cb-4fa1-475a-94fc-477abd69cb50
+forks:
+- af2ee192-77b3-4a1d-abc2-90061d09af8a
+attribution:
+  original: af2ee192-77b3-4a1d-abc2-90061d09af8a
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 14253b87317e114cfe7cfe5715b1ac735b00f42e

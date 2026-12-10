@@ -1,0 +1,7 @@
+title: Git code I can understand to prove a buffer has all changes.
+pid: 5cac9204-5363-47a8-8401-07285f43634b
+body: |2-
+  For all unstaged git changes, there is a node here showing them,
+  unfolded like a member of U.
+  For every unstaged change here, what it represents is stored
+  in the git code.

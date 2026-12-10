@@ -1,0 +1,40 @@
+title: for content relationships that they move
+pid: e5af8f45-c1d1-4a49-ad0f-307c4309aff3
+body: |2-
+  maybe keep that, perhaps sorting further in,
+  and maybe delete other places
+  look for justifications.
+  They might move a big subset of the content of N
+    to the same other node M,
+    those moved content should be shown grouped together:
+  #+begin_example
+    // A view built for me
+    - (mine) x
+     - these mirror it ...
+     - (you) moved these together // system message
+      - these // system message
+       - a
+       - b
+      - to here // system message
+       - y
+       - z
+     - (you) moved these together
+       - these ..
+       - to here
+         // some set of places not equal to {y,z}) ...
+     - (you) copied these together // copy = you didn't hide them
+       - these ..
+       - to here ...
+     - a
+     - b
+  #+end_example
+  The author-moved groups update themselves (the view heals).
+  If you moved a to y and z and I visit y, see a there for you
+    and put a there for me too (which needs a gesture),
+  then the report now is only that we differ in a's placement in that
+    you moved(hid here) a and put a under z.
+    If I then delete a here, it vanishes from that author-moved
+    group entirely, because there's no reason to talk about it here now.
+    But I might not want to do that before having also decided
+    whether to make it content of z,
+    because I'll lose the note that it is now in z.

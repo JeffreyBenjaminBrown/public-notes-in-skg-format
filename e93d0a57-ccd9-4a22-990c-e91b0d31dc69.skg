@@ -1,0 +1,7 @@
+title: Editability and member depiction should be separable.
+pid: e93d0a57-ccd9-4a22-990c-e91b0d31dc69
+body: |2-
+  You might ask that a viewnode remain uneditable
+  while asking to view all of its content.
+
+  But there's no need to separate editability of text from editability of content.

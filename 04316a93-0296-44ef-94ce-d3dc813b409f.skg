@@ -1,0 +1,10 @@
+title: skg vs. git
+pid: 04316a93-0296-44ef-94ce-d3dc813b409f
+body: |2-
+  It's an interesting comparison. They use similar words (forks, merge) but they're about different things. In git the thing you are forking and merging is a whole collection of data, and you do lots of it. In skg the things being forked and merged are individual nodes in the graph. It seems awfully heavyweight to make a git repository for each node; my graph has 62,000. And they're already in git repos. Often a node is just a word like "todo" or "problems" plus a list of content (IDs); its meaning comes from what it contains and what contains it.
+
+  So far, forking in skg is not the inverse of merging. If you and I keep separate forks of something, we'll keep them for as long as we want, distinct. Yours is how you want to see that thing, and mine is how I want to see it. Forks are not made with the intention of altering the forkee.
+
+  That said, sometimes the forkee's author would like to incorporate the changes a forker made.
+
+  Merging in skg just creates one node that has everything they both had. It has both their IDs, so references to either of them (even ones by people you don't know about) still land at the merged node. The nodes that the merged node contains are deduplicated automatically. Deduplicating the text is a judgment call that can't be automated. And even the nodes probably deserve to be reordered -- another judgment call.

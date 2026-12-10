@@ -1,4 +1,4 @@
-title: Let's make all private except claude-private.
+title: DONE Let's make all public except claude-private.
 pid: ebd61f55-1792-44a7-bbb5-d5a89a7acfa6
 body: |2-
   That one should be the only one that mentions my private nodes.

@@ -1,0 +1,11 @@
+title: hide from context = has been processed in context
+pid: f7dc59ca-b610-4f40-8d33-514b553450e2
+body: |2-
+  problem: Hide rels can be broken by the hidden's author.
+
+  solution: Say 'I hide [hidden] from [branch, not node]".
+  i.e. N hides H would apply not just to what the forks of N hide,
+  but to what each of their containerward nodes hide, too.
+
+  implication: a hide should be promotable from its hider
+  to its hider's container

@@ -1,0 +1,15 @@
+title: a move would record a hide
+pid: dab1d651-f638-48b3-8b45-25084cf7de94
+body: |2-
+  Up to now it has recorded none (first section). The reason would
+  need a hide to hang on, so the hide would be written, with
+  'z contains y' as its reason.
+contains:
+- d89b39ca-6a2d-4a57-9a68-6a9bc9d37600
+forks:
+- 02cc1556-1c4c-4a57-95fc-ce43f6d5dfe2
+attribution:
+  original: 02cc1556-1c4c-4a57-95fc-ce43f6d5dfe2
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 4d84be0d09d212f6914b89ff85aa585538ca6fe9

@@ -1,0 +1,12 @@
+title: fixed for the user
+pid: 6915198a-5388-41db-ae57-49fb18af9b76
+body: |2-
+  These is not for the user to edit, but they are implemented
+  (not duplicated -- this should be the single source of truth)
+  via a DSL that is maximally readable for the user.
+contains:
+- 6e486b21-bfa0-42df-ba9f-5216cc7e1be6
+- 6d725b8e-2aeb-4e3a-a3a3-f385ffb37239
+- 15504520-41fc-46a2-b69c-6f77e9c392b3
+- 1f808132-34c4-4426-9ac3-05e18752a9a8
+- 4a94dd2e-a16a-4a31-ac42-efe096a24f31

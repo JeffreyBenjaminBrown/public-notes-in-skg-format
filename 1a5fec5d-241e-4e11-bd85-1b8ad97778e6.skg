@@ -1,0 +1,12 @@
+title: Claude proposes
+pid: 1a5fec5d-241e-4e11-bd85-1b8ad97778e6
+body: |2-
+  Write down what you think a user would have to write,
+  if they needed to express exactly the details now in place for
+  the hardest domain: statements about (view + graph).
+
+  For each rule, describe what relevant logic the vocabulary omits.
+
+  Let us use exactly Haskell syntax. It's sufficient and nearly silent.
+contains:
+- d664bdca-a411-4a1c-bea8-97a8f12f4ad2

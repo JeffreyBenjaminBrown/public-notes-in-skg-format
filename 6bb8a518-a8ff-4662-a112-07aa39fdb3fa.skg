@@ -1,0 +1,7 @@
+title: mail is a request to process soemthing, not the thing to process
+pid: 6bb8a518-a8ff-4662-a112-07aa39fdb3fa
+body: |2-
+  If I mail you X, I put a link to X in my mailbox to you.
+  You can then respond by writing on X,
+  and then put a link to your response in your mail to me.
+  The dialog is separate from the system of alerts about it.

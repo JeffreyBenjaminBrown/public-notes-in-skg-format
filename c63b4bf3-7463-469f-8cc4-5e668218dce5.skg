@@ -1,0 +1,31 @@
+title: I *want* deletion.
+pid: c63b4bf3-7463-469f-8cc4-5e668218dce5
+body: |2-
+  To move is to delete some information.
+  A lot of my collections are too fat. Many of their content deserve
+  to be somewhere more specific. Many of them should be merged.
+  Either of those operations done literally loses information.
+  But if you merely hide for yourself the things that you think
+  deserve to go or be elsewhere,
+  you can (with the [[id:baac7a03-3b68-4dd8-82a9-fc0758cfd200][higher-order data syntax]])
+  decorate each of your hides with justifications.
+  Imagine your file:
+  #+begin_example
+    ID: x
+    title: _
+    ...
+    it hides gen1 because gen2
+      thing you hid
+        another node whose presence justifies not having this here
+      y : ID
+        the fact that y is now content of z, represented "(_ contains _, x, y)" or (the ID of "_ contains _", x, y)
+  #+end_example
+  Notice that a hide can be justified by
+  a single node's ID or a relationship between some nodes.
+
+  I might later also ask for a global hide functionality --
+  not 'node hides node' but 'author hides node' --
+  which might prompt the hidden author to delete things,
+  esp. if the hiding author attached justifications.
+  Which I admit would be a big ask for a human,
+  but I think Claude would smash it.

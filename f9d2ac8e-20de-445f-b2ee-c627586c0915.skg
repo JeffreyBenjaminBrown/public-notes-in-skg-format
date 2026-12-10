@@ -1,0 +1,7 @@
+title: The link stack should include modification times, too.
+pid: f9d2ac8e-20de-445f-b2ee-c627586c0915
+body: |2-
+  And one of the ways to paste a node should be with its timestamp:
+  [[id:_][timestamp:_][label]].
+  That displays ugly in Emacs -- the label looks like "timestamp:_][label";
+  let's fix that. If you think the format should be different, say so.

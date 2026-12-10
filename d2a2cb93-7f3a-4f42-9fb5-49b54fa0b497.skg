@@ -1,0 +1,5 @@
+title: 'bug : point jumping for no reason'
+pid: d2a2cb93-7f3a-4f42-9fb5-49b54fa0b497
+body: |2-
+  When I save in one buffer, (sometimes? always?)
+  point moves (always to the top?) of some other buffer.

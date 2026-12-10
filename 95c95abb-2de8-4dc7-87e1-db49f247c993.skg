@@ -1,0 +1,27 @@
+title: '? record sub-node divisions the same node way'
+pid: 95c95abb-2de8-4dc7-87e1-db49f247c993
+body: |2-
+  recognize them up to isomorphism,
+  so
+  #+begin_example
+  hello there
+        said someone
+        from thing
+             (where thing, whose name needn't be mentioned in this paren,
+              bla bla bla)
+  #+end_example
+
+  or
+  #+begin_example
+  hello there
+        said someone
+        from thing*
+             \* bla bla bla
+  #+end_example
+
+  or
+  #+begin_example
+  hello there
+        said someone
+        from thing(bla bla bla)
+  #+end_example

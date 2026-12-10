@@ -1,0 +1,65 @@
+title: 'OBSOLETE because flat mail seems better : order and structure an outbox by sender-priority and reader-convenience'
+pid: d6e835ba-86d7-4dad-b0a9-ff49571e15d0
+body: |2-
+  What I mean by 'by priority and convenience' is that the most important should be
+  nearest to the top of the stack,
+  but not to a degree that makes them hard to process.
+  It's not literally a stack, the order I process it in is up to me,
+  but I tend to do it from the top.
+
+  Formally, my traversal could be called doubly-truncated DFS:
+  I only view something's content (descend into it treewise) if I want to,
+  and I only read until I feel done, which usually happens before finishing
+  the tree I started at. And I finish earlier if the reading is harder,
+  which depends on its structure.
+
+  What that means to a writer is probably a slippery judgment call.
+  Consider a mailbox like the following, where each node's number is its priority
+  (lower is better; inf means who cares)
+  #+begin_example
+    - 3
+    -- 1
+    -- 2
+  #+end_example
+  is easier to read, even though slightly out of order,
+  relative to this:
+  #+begin_example
+    - 1
+    -- its containers
+    --- 3
+    - 2
+    -- its containers
+    --- 3
+    - 3
+    -- 1
+    -- 2
+  #+end_example
+  On the other hand, this:
+  #+begin_example
+    - inf
+    -- inf
+    -- 1
+    -- inf
+    -- inf
+    -- inf
+    -- inf
+    -- inf
+    -- 2
+    -- inf
+    -- inf
+    -- inf
+    -- inf
+  #+end_example
+  is harder to read than this:
+  #+begin_example
+    - 1
+    -- its containers
+    --- inf
+    ---- inf
+    - 2
+    -- its containers
+    --- inf
+    ---- inf
+  #+end_example
+  I'm not sure number of characters is the right measure;
+  I suspect it's an art, but it's probably flavored that way.

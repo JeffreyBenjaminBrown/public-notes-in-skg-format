@@ -1,0 +1,14 @@
+title: Each element should record the rel to its parent as normal metadata.
+pid: 496eb56d-65c2-4f50-ba82-c4849a759063
+body: |2-
+  I think Claude built a separate special parser
+  for a reduced, plaintext herald syntax
+  used in the link stack. It might as well just be the ordinary metadata,
+  and displayed via the ordinary herald mode.
+
+  The metadata needn't include anything beyond the id,
+  the one rel, and that it is write-protected.
+  This way we can also drop the ID from the body of each node in the stack,
+  and treat it like any other buffer.
+  But skg should refuse to paste any malformed chain in the stack --
+  one that's not connected, or one that's not a topological line.

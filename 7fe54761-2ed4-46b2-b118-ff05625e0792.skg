@@ -1,0 +1,6 @@
+title: They need not display both sides of a fork.
+pid: 7fe54761-2ed4-46b2-b118-ff05625e0792
+body: |2-
+  If the path is "N / M ~ M' / O", let's just show "N / M ~/ O".
+  They can still be represented via the full path.
+  They'll be more readable that way.

@@ -1,0 +1,4 @@
+title: use a (query + Kleisli?) monad
+pid: d3c24da9-57c2-4582-a958-31d852429faa
+body: |2-
+  so that (forkers . containers) can be applied to either and be of one type

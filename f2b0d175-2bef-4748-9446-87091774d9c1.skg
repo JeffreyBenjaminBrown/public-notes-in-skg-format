@@ -1,0 +1,12 @@
+title: what I originally wrote
+pid: f2b0d175-2bef-4748-9446-87091774d9c1
+body: |2-
+  To respond to your node, I fork it, and add content under it.
+  Later, reading that, my fork looks like my words, which is confusing.
+
+  When a fork is created from author A's node,
+  the new .skg file should record that fact,
+  so that the home skgrepo herald can say '<forking author/original author>,
+  with the three characters in "</>" being literals.
+  A command 'skg-strip-attribution' lets them remove that field if they want.
+  (Evergreen notes are likely not to need it; dialog definitely needs it.)

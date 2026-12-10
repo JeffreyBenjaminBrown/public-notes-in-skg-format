@@ -1,0 +1,21 @@
+title: WAITING one relation first, or the whole syntax
+pid: dd5c773a-59c0-44db-934e-76042cd87e6b
+body: |2-
+  I would build 'hides ... because' first. Its reasons would be
+  notes, and tuples of 'contains' and 'forks' with your recursion.
+  The refusal would come with it. The file form would be one that
+  the [[id:baac7a03-3b68-4dd8-82a9-fc0758cfd200][higher-order data syntax]] could read later.
+  Types, relations that users define, and reasons on relationships
+  other than hides and refusals would wait.
+  Your note on making it pronounceable said the first thing you
+  wanted was a clear way to state relationships. Would this order
+  suit you, or would you want more of the syntax first?
+contains:
+- d027f16c-85f8-4a00-ac46-a3f08168ab67
+forks:
+- e9816a86-28ce-496e-ae12-4f2ac54046aa
+attribution:
+  original: e9816a86-28ce-496e-ae12-4f2ac54046aa
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 9c28d171b7005b1c8f69631c1a71091677555b80

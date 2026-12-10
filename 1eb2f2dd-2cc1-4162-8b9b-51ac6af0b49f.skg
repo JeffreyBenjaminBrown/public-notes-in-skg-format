@@ -1,0 +1,8 @@
+title: validation in the dsl
+pid: 1eb2f2dd-2cc1-4162-8b9b-51ac6af0b49f
+body: |2-
+    - validation-draft.org
+    - Skg/Validate/Check.hs
+    - Skg/Validate/Headline.hs
+    - Skg/Validate/Rules.hs
+    - Skg/Validate/Vocabulary.hs

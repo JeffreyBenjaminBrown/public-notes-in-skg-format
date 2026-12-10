@@ -1,0 +1,17 @@
+title: graph representation
+pid: a1a3f4ff-e19c-4b0e-8cd6-6a0bb0ed8127
+body: |2-
+  Nodes have IDs.
+  Some nodes are relations, like "_ needs _",
+    which serve as templates for relationships, like 'horses need water'.
+  Some nodes are types, like 'person' or 'concept'.
+  Types are optional.
+  There's a node called node type and a node called relation,
+    which both have type 'node type',
+    represented by the node of the same name.
+  A relation is an interleaved sequence of text and types,
+    where the type can be as general as 'node',
+    which is represented as an underscore.
+  Relationships are (relation, x, x ...) tuples,
+    of arity N+1, where N is the relation's arity,
+    and each x is from the enum {Node, String, Float}.

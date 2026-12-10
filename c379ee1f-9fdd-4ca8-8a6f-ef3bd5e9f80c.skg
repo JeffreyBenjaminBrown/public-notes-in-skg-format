@@ -1,0 +1,8 @@
+title: 'for title, body changes: no new system behavior needed'
+pid: c379ee1f-9fdd-4ca8-8a6f-ef3bd5e9f80c
+body: |2-
+  If both titles are shown, the user has all they need
+  in order to edit (inc. make identical,
+                    in which case the view abbreviates)
+  the title.
+  Ditto the body.

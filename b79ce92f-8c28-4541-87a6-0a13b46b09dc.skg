@@ -1,0 +1,12 @@
+title: I hope to be able to compile it.
+pid: b79ce92f-8c28-4541-87a6-0a13b46b09dc
+body: |2-
+  It's conceivable that the user could declara a lot of things like "for all _ there exist _ such that for all _ ... such that _" that would take stupid-long to run if answered in serial the naive way. We'll want some way to collect those many checks into fewer traversals.
+
+  I guess it would not hurt to create a language for expressing
+  how to compute multiple properties in a single traversal.
+  I was hoping to hide those details entirely from the user,
+  but since they will have to exist, we might as well
+  create the language for them now.
+
+  Statements in it would look something like "given that these two rules are of the form (for all _ there exists _ such that _), I can do them both in this one bfs postorder pass."

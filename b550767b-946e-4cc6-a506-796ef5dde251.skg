@@ -1,0 +1,12 @@
+title: Process markers will forget the origin of the processed content.
+pid: b550767b-946e-4cc6-a506-796ef5dde251
+body: |2-
+  The picture is [[id:7085e070-e21b-4d5c-9a3a-821eb2a5b6ba][here]].
+
+  Maybe more complication would be better but I suspect not.
+  If in my view of N I hide H, I hide H from every fork of anything
+  in the recursive content of N, even if H appears in some third author's
+  fork.
+
+  This is *not entirely satisfactory*. H's author, or someone else,
+  might make an edit that leads O's author to want to see H again.

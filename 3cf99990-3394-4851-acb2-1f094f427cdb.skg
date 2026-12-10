@@ -1,0 +1,14 @@
+title: forks needs a new "CK" herald
+pid: 3cf99990-3394-4851-acb2-1f094f427cdb
+body: |2-
+  Viewing data from my perspective, I'll see my forker in place
+  of what its parent actually contains. It needs a visual callout.
+  The herald would be 'aCK' -- the parent contains
+  something that this node mirrors. If your x contains your y,
+  from my perspective x should look like this:
+  #+begin_example
+    - (yours) x
+    -- (aCK) my y'
+  #+end_example
+  Without this, those overridden views show as if
+  the forker is unrelated to its parent.

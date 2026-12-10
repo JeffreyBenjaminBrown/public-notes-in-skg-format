@@ -1,0 +1,16 @@
+title: '? who would own a new category'
+pid: c77b553d-e718-4e8c-8028-a8cda45397bd
+body: |2-
+  When a reason placed y under a category I made, how would the
+  category become yours?
+  I would suggest that its home move to your skgrepo when you took
+  it, so that your graph would never depend on mine.
+contains:
+- 03c53612-2131-4e40-a64a-7bcd03a41626
+forks:
+- 00367249-c207-4d97-ba68-ba1f15b99a9a
+attribution:
+  original: 00367249-c207-4d97-ba68-ba1f15b99a9a
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 086e6f5c1b0989cb604d1b4753959be65a08768e

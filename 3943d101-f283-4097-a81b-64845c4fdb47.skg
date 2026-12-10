@@ -1,0 +1,14 @@
+title: 'format extension: labels for relationshps'
+pid: 3943d101-f283-4097-a81b-64845c4fdb47
+body: |2-
+  Two syntax changes:
+  #+begin_example
+    // a skg file
+    id: _
+    title: text with [[skgid:<an id as usual>,quiet][a quiet link]] // NEW
+    forks:
+      <an id>
+        dependent                                  // NEW
+  #+end_example
+  The link has a 'quiet' label, and the fork a 'dependent' label.
+  The labels can be [[id:124c5461-3648-4bcd-81fc-7340373d4071][v-kv list]]s.

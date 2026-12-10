@@ -1,0 +1,28 @@
+title: the herald rules
+pid: 483eb5eb-0a8d-4261-85a0-a75f80ae7ff5
+body: |2-
+  #+begin_example
+  type Font = Font { text       : Color,
+                     background : Color }
+  styles : Map String Font
+    = fromList [
+        error = Font { text = white, background = red }, // or whatever it is
+        interesting = ...
+        ... ]
+
+  nContainers = { progn = the way to compute it,
+                  style },
+  nMentnioners = ...
+  ...
+  homeSkgRepo = { progn, style }
+  nAliases = ...
+  herald : (v : viewnode) -> (herald : string)
+    = case v of
+      vognode -> let gn : gnid = gnid(v)
+                 in intercalate( " ",
+                      [ show nContainers(gn) + "C" + show nContent(n),
+                        // similarly the mention herald, etc.
+                        ... ]
+      aliasesFolder -> let n : gnid = gnid(parent(v)
+                       in ...
+  #+end_example

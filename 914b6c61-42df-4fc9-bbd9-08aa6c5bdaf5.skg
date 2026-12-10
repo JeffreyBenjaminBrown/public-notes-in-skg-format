@@ -1,0 +1,16 @@
+title: Graph-aware search should be representable.
+pid: 914b6c61-42df-4fc9-bbd9-08aa6c5bdaf5
+body: |2-
+  Example of the kind of search the user would want to express:
+
+  For every node n with "skg", find all nodes within 1 hop in either direction
+  (including n itself) with any of the terms in the body of this node:
+  #+begin_example
+    - strings near language
+    lang.*
+    synt.*
+    symb.*
+    char.*
+    font
+    style
+  #+end_example

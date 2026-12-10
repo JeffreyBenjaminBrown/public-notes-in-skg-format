@@ -1,0 +1,13 @@
+title: AWAITS migrate my data
+pid: 3019e128-1d81-4ed4-845d-3272ea5a80a9
+body: |2-
+  Claude:
+
+    The steps:
+    1. Commit each skgrepo.
+    2. Stop both servers.
+    3. Run migrate.py --dry-run, then for real, over all of them.
+    4. Commit each skgrepo again.
+    5. Remove the line from both configs and restart.
+
+    I can do steps 2 to 5 once you've committed. Say when.

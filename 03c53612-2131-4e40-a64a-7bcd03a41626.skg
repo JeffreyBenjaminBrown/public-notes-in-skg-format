@@ -1,0 +1,6 @@
+title: It should be possible to fork without duplicating contents.
+pid: 03c53612-2131-4e40-a64a-7bcd03a41626
+body: |2-
+  I guess it is but it's kind of involved.
+  I'd like a command, 'fork-unprocessed', that creates an empty forker,
+  so all the forkee's content are still viewable under the forkee.

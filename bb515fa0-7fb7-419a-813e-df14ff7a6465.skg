@@ -1,0 +1,8 @@
+title: 'BUG : Cycling todo puts the whole node in allcaps'
+pid: bb515fa0-7fb7-419a-813e-df14ff7a6465
+body: |2-
+  My config uses four states: todo, ongoing, awaits and done.
+  when i cycle from empty to todo and then past it,
+  or from empty to done and then past it,
+  or perhaps between any two non-empty states,
+  it capitalizes too many things.

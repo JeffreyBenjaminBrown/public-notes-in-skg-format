@@ -1,0 +1,9 @@
+title: Keep progress markers up to date.
+pid: c9eedf7f-c060-48ff-a84c-150a22f14b61
+body: |2-
+  If you write "i'm on it" and then later write "it's done", that's confusing.
+  It is legitimate to rewrite a progress marker, if that would not invalidate
+  its other relationships. But it might, e.g., if I responded to the status marker.
+  If it would, then just prepend (as text) some indicator
+  (e.g. DONE or OBSOLETE) to its title, and a child explaining the indicator,
+  and then prepend (as a node) the new status marker before the old one.

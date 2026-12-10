@@ -1,0 +1,17 @@
+title: SETTLED 'author hides node' in the first build
+pid: bbc8a5ec-ae00-4991-a657-554dcd9f52d4
+body: |2-
+  You said you might ask for it later, and your sketch of a
+  rejection already lists 'author hides x'. I would want it in the
+  first build: "y should not be a note of its own, d says the same"
+  is about no one collection. Would you?
+  You answered: yes.
+contains:
+- 27eaeef3-4fbc-4e27-9155-e8371740cd1d
+forks:
+- e0098d69-6b1a-4022-b624-0c7a9770391d
+attribution:
+  original: e0098d69-6b1a-4022-b624-0c7a9770391d
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 97bea2d348acb0544d3d52e6966a7e5f32f6a14b

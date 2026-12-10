@@ -1,0 +1,30 @@
+title: .skg file representation
+pid: 5cba0a95-4fda-4165-a0f6-bb6446ad1481
+body: |2-
+  A .skg file can encode any number of relationships.
+  It can itself represent a relationship or an atom.
+  A relationship has no title field. It can have a body and content.
+  The title it presents makes a visual distinction
+  between the words of the relation (template)
+  and the members of the relationship.
+  Multiple skgrepos can describe the same relationship.
+  (Thus most relationships do not have an ID,
+  because no file *is* that relationship,
+  even though (every? certainly most) relationships are defined in some file.)
+
+  A .skg file has some special 'preposition' words,
+  which stand in for IDs or collections of IDs.
+  The word 'it' refers to the node the file represents.
+  There are also a, b etc. referring to parent, grandparent etc.,
+  and gen1 referring to children, gen2 to grandchildren etc.,
+  where the parenting relationship is via indentation.
+  The prepositions help representing similar relationships
+  without repeating IDs unnecessarily.
+
+  Some keywords are reserved for nodes or types in .skg files.
+  skg-system should list them.
+  They include type, relation, relationship, contains,
+  etc. Anything that we repeat a lot is a good candidate.
+  skg-system includes a node that links each reserved word
+  to the node (probably of type type or relation)
+  that explains how to use it.

@@ -1,0 +1,6 @@
+title: skg should check that these remain valid
+pid: 32355a4f-6f67-4b5f-8f7d-333667744f72
+body: |2-
+  It could be that a justification is recorded, and later things are moved,
+  such that it no longer holds.
+  Such justifications should carry a red 'false' herald.

@@ -1,0 +1,12 @@
+title: I like it! Also recursion.
+pid: 901c0c05-c71e-4133-878a-9c99069ad8c7
+body: |2-
+  z /.. y means y is in z's recursive contents,
+  m ~.. y similarly (not sure why you'd say that, though)
+  m (/ fork).. n says that n is in the content reachable from m
+    in the contentward direction + either forkward direction
+  m (/ forkee).. n would be almost the same but only forkeeward
+contains:
+- 754d03b4-5b75-439c-8136-8516742003a3
+forks:
+- 47290657-cfb0-44ba-9aaf-d1828a102e00

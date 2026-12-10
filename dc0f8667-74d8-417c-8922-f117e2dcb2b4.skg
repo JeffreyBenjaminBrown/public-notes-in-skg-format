@@ -1,0 +1,6 @@
+title: distinguish links into the same context from links not so
+pid: dc0f8667-74d8-417c-8922-f117e2dcb2b4
+body: |2-
+  This can be achieved by leaving links unchanged
+  but making content (and perhaps other) edges taggable
+  'prune (write-protected, no content) at first view'

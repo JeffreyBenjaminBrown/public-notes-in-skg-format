@@ -3,6 +3,8 @@ aliases:
 - enlightenment, visions of
 pid: abb4ed18-7bcb-4865-93a1-2591ceb0c8ea
 contains:
+- 04d1c127-a972-4634-b8c6-3fee81d853aa
+- f71f1b47-fb63-4b06-a592-b934649c7c49
 - 951bb179-2f07-45c0-b0ea-af50bffb464c
 - 097846c1-fcc1-4e5e-8428-f95bdc40acfa
 - c61485ff-1202-4f07-964d-49446366001f
@@ -30,6 +32,7 @@ contains:
 - 8d85b925-105f-4749-9eb4-7fdb807513c0
 - 448a536d-b197-4eb3-ad76-4f47e4fe2657
 - 7e0b9759-e28a-4737-8589-bdf70e38a465
+- 5776340a-ea06-427d-b4d7-1ca4816cdcd9
 - e02b0b34-7415-45e0-96c8-b01d63c9cef6
 flags:
 - Had_ID_Before_Import

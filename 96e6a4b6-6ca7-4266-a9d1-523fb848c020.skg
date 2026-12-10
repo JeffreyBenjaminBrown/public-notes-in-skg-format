@@ -1,0 +1,41 @@
+title: Would folders saved like org text be simpler?
+pid: 96e6a4b6-6ca7-4266-a9d1-523fb848c020
+body: |2-
+  That is, the text of the file might structure
+  the process history. (The //-prefixed comments would be omitted.)
+  #+begin_example
+    id: _
+    title: _
+    content:
+      <an ID>
+      <an ID>
+      ...
+    processed:
+      * o // no comment
+      * m
+      ** it duplicates [[link to m']]
+      * n
+      ** it just doesn't make sense
+  #+end_example
+  My user experience would be like this:
+  #+begin_example
+    - (mine) n
+    -- its flock
+    --- (yours) n'
+    ---- "<c> labels some of it processed"
+         // could be an earlier ancestor than <c>, too
+         ... some ids ...
+    ----- "and some without integration"
+          ... some ids ...
+    ---- x
+    ---- y
+  #+end_example
+  If I have integrated x, I can move x to the members of
+  "<c> labels some of it processed", but not the subfolder
+  "and some without integration"; an error message explains that
+  the latter would be a lie. Similarly, if x is unintegrated,
+  I can move x to the latter and not the former.
+
+  In either place, I can record arbitrary org text under x.
+  Unusually, skg does not parse that org-text as a skg tree,
+  but merely an org-forest rooted at x.

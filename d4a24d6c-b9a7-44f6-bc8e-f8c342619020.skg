@@ -1,0 +1,25 @@
+title: 'agreed: a list answers in entries'
+pid: d4a24d6c-b9a7-44f6-bc8e-f8c342619020
+body: |2-
+  You are right, and the fix would be a type for what a list holds.
+  #+begin_example
+  data Entry  = Entry { spelled :: Id, relRepo :: Skgrepo, target :: Target }
+  data Target = Present Note      -- the ID names a note the user may see
+              | KeptOut           -- it names a note the skgrepo restriction keeps out
+              | Missing           -- it names nothing
+  entries :: Rel -> Note -> Q Entry          -- data Rel = Contains | Forks | Hides
+  #+end_example
+  Read an ~Entry~ as one line of a note's file: the ID as written, the
+  skgrepo that records it, and what the ID turns out to name. The code
+  had these three cases under the names present, restricted and
+  absent. Your "a few kinds of notes" would be the constructors of
+  ~Target~.
+contains:
+- e2f736a1-dd9a-4e06-842b-d1edfd0bca0c
+forks:
+- 483a339d-938e-4937-ac34-54e36a374f54
+attribution:
+  original: 483a339d-938e-4937-ac34-54e36a374f54
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 080b8e97c5110f5cec3427b1ce2a4da318a05c39

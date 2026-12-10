@@ -1,0 +1,7 @@
+title: store 'this node is rooty for this search term'
+pid: cfde2228-0b4e-458b-9670-fa35e28293fe
+body: |2-
+  And put all rooty-to-some-term nodes at the top of search results.
+  User is helped if they remember to mark things rooty
+    after reading down through a search result list.
+  If a unique rooty-for-all-terms node arises, skip the menu.

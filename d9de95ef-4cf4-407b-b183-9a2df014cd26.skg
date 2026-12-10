@@ -1,0 +1,7 @@
+title: to answer mail
+pid: d9de95ef-4cf4-407b-b183-9a2df014cd26
+body: |2-
+  give (a fork of) the notification a content-child with a progress report like
+  'I responded to that [here]', where [here] is a link, or some links.
+  You should duplicate that in your outbox to me *only* if you await
+  my processing of it.

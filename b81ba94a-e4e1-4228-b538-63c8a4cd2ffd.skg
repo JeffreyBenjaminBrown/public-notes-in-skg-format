@@ -1,0 +1,12 @@
+title: requirements
+pid: b81ba94a-e4e1-4228-b538-63c8a4cd2ffd
+body: |2-
+  All data that Obsidian does not express -- IDs on every paragraph,
+  hide, fork, etc. -- should still be in the metadata.
+  The transformation should be lossless.
+  A command to export the entire graph,
+  and a syntax for exporting only things marked for it
+  (already implemented for export to org mode).
+
+  A .skg file protocol by which an Obsidian user could
+  respond to my data, using the full skg operation vocabulary.

@@ -1,0 +1,20 @@
+title: the idea
+pid: 1d11a201-c7ee-41d4-b59f-7fa04fdab4b3
+body: |2-
+  'type' is a node, nodes have optional types,
+  some nodes (inc. the canonical relations
+              like 'contains|includes' or 'forks')
+  have type 'relation', meaning the template for a relatinoship,
+  encoded like '_ {contains, uses, suggests ...} _'
+  or with types as '[type] {contains, ...} [type] ...',
+  and a node can encode arbitrary relationships,
+  using (relation: member, member, ...) syntax,
+  where each member can itself be a rel,
+  and might be indicated by its ID if elsewhere
+  or might be stated wholesale if owned by that file.
+
+  Formally, a relation is some text with underscores,
+  plus a map from each underscore's position
+  to an optional node type.
+  The types are not enforced because people can write what they want,
+  but indicate how to use the relation.

@@ -1,0 +1,6 @@
+title: each view of a new forkee should gain a forks folder
+pid: b44f3aae-6a35-4d5e-ab87-5c90ddac1984
+body: |2-
+  after the save in which a user forks a note,
+  to show the user what they just made,
+  because they surely want to see it.

@@ -1,0 +1,29 @@
+title: not sure about this
+pid: c37f8e12-417b-40d9-af9e-1b3a63420669
+body: |2-
+  These processing marks should be recorded in a file, skg-processed.org,
+  found next to the user's skgconfig.
+  The top level should be commit hashes.
+  The next level can be UUIDs, formatted "id:<the id>",
+  or a comma-separated list of values and colon-separated kv pairs,
+  where "id" cannot be one of the keys in a key-value pair.
+
+  So in this:
+  #+begin_example
+    * <commit hash>
+    ** read thoroughly, filed:badly
+    *** id:x
+    *** id:y
+    **** intend to revisit
+    ** id:z
+  #+end_example
+  the value "read thoroughly" and the kv pair "filed:badly" apply to both x and y,
+  and the value "intend to revisit" applies to y,
+  while no values or kv pairs apply to z.
+
+  Newly processed nodes should be inserted at the top of the section
+  of the file with the relevant commit.
+
+  The client should continue to show two separate folders,
+  "you integrated these" and "you processed these without integrating them",
+  in a view (any kind of view) of the content of forks.

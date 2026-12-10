@@ -1,0 +1,4 @@
+title: that perspecive change command should be C-c v p
+pid: 470779ec-40ba-4a03-a205-b6f46624472d
+body: |2-
+  'o' must be a holdover from the osbolete override relation

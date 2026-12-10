@@ -1,0 +1,19 @@
+title: a flatter fork view
+pid: 1a424a04-538c-4d22-8e25-ccbfa40bca2e
+body: |2-
+  #+begin_example
+    - (user1) x
+    -- "its mirrors" // this folder is already implemented
+    -- "mirrored content" // different authors' work combined
+    --- (user2) y // e.g. x' is the fork user2 made of x, and y is in x'
+    --- (user3) z
+    --- "and these things, which you hid"
+    ---- ...
+    -- (user1) a
+    -- (user1) b
+    ...
+  #+end_example
+  Content can be integrated into x (or elsewhere) from one of its mirrors as usual,
+  but can also be integrated from the flat 'mirrored content' folder.
+contains:
+- 92716dcc-b012-4314-bb27-bab532c53709

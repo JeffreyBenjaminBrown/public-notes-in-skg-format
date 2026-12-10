@@ -1,0 +1,5 @@
+title: new hide relationships
+pid: 2c52001e-4be4-423d-8afb-e1cab87c78f5
+body: |2-
+  show on the hidden as "h:author" if author just hid it,
+  or "i:author" if author integrated it elsewhere

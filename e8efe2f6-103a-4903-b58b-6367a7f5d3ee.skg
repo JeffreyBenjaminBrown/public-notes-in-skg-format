@@ -1,0 +1,10 @@
+title: a sequence of explanatory steps for skg
+pid: e8efe2f6-103a-4903-b58b-6367a7f5d3ee
+body: |2-
+  serial from $ simplest & first
+  - counting stars
+  - make a collection
+  - visit a subtree
+  - make an alias folder
+    - notice that when you save, it now says 'alias'
+    - some viewnodes are not graphnodes

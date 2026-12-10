@@ -1,0 +1,4 @@
+title: Forks should be pruned by default.
+pid: 61a94477-375c-404b-93b3-0a8a6c05cb58
+body: |2-
+  Otherwise a view with lots of responses can explode.

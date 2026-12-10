@@ -1,0 +1,7 @@
+title: In a strictly better representation, the body of a container node would be a tuple interleaved with the content.
+pid: 102ce0f4-ee18-4ad2-a76f-22036dc8e63f
+body: |2-
+  And that guiding body could be labeled obvious,
+  in which case it would start folded, no lines just a herald.
+
+  But I think everyone understands the (isomorphic-to-)org model.

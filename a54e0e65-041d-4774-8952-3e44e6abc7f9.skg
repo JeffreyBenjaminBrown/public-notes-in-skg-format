@@ -1,0 +1,6 @@
+title: We'd better check for bad attributions
+pid: a54e0e65-041d-4774-8952-3e44e6abc7f9
+body: |2-
+  when we validate the graph.
+  someone could change the names of their coauthors.
+  skg should make it easy to fix those misattributions.

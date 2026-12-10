@@ -1,0 +1,34 @@
+title: I imagine this .skg syntax.
+pid: 2ec286c8-bddb-4e83-8cda-29e9f81705a9
+body: |2-
+  #+begin_example
+    // here the parenthetical "its" is omittable but clarifying
+    (its) id: _
+    (its) title: _
+    // ... maybe many more fields, but end with the relationships:
+    <a relationship on it, these, and the values {gen 1, gen2, ...}
+      <a relationship or an atom>
+      <a relationship or an atom>
+      ...
+    <a relationship on it and these>
+    ...
+  #+end_example
+  For instance:
+  #+begin_example
+    id: coolTopic
+    title:
+    it contains these:
+      // 'contains' might be written not with the word 'contains'
+          but with the ID of the contains relation.
+          That makes files difficult for the uninitiated to read.
+          Perhaps a privileged set of short IDs should belong to
+          some nodes in skg-system.
+      ID
+      ID
+      ...
+    (the ID for "[requirement] would help [system] accomplish [goal]", it, gen1, gen2) // that is, "it would help gen1 accomplish gen2"
+      x
+        y  // that is, coolTopic would help x accomplish y
+      z
+        w
+  #+end_example

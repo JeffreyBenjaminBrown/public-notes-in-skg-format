@@ -1,0 +1,8 @@
+title: how to subdivide writing atomically
+pid: 13bd6e7b-094f-40be-bfd0-2a3241e25be6
+body: |2-
+  It is a judgment call. It should not be too fine,
+  but it should be pretty fine.
+  Maybe no longer than a paragraph in the text.
+  Any number of children, but a long flat list is often wrong.
+  An atom that collects content might deserve [[id:3866b401-183f-4932-810d-54acd24492f5][reading instructions]].

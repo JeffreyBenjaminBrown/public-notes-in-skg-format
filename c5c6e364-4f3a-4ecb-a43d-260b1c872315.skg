@@ -1,0 +1,8 @@
+title: '''Have processed'' and ''don''t need | would delete'' are separate.'
+pid: c5c6e364-4f3a-4ecb-a43d-260b1c872315
+body: |2-
+  So far they have been conflated in the "hide" relationship.
+  But the two separable axes are whether the forked content is processed
+  (in which case it should be omitted (or buried in subfolders) in views of forks)
+  and whether the user has integrated the forked content into their graph.
+  To hide is to mark it processed without having integrated it.

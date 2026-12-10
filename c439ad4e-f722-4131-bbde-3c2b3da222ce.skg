@@ -1,0 +1,29 @@
+title: rethinking it
+pid: c439ad4e-f722-4131-bbde-3c2b3da222ce
+body: |2-
+  One processes a fork's content in the context of the fork.
+  One would want to record both kinds of information:
+  "I processed [data : node] from [context : node]"
+  (where ":" means has-type).
+
+  By default, marking the data processed should record such a rel,
+  where the fork is the context.
+  But the user might choose to change the context to another value --
+  e.g. to their own fork, or to something containerward of it.
+
+  Similarly, one can process how another processed the data.
+  How they hid it is likely to be especially interesting.
+  But if they integrated it, that could be interesting too.
+
+  Attaching justifications to how one processed something seems nice to have,
+  but also might be unrealistically complex. Do I even have the time
+  to read your justifications? For deletes it might be needed; for other things,
+  I can probably usually just read its containerward ancestry
+  to see where else you put it.
+
+  I will want to know when you have updated something.
+  My commits are infrequent, and not everyone uses git,
+  so timestamps seem more general.
+  A recursive traversal will be needed, and might be expensive:
+  If I processed X, and you have since updated Y which X contains,
+  I will ideally be notified.

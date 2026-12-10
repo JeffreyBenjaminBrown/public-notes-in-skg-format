@@ -1,0 +1,13 @@
+title: dependent fork ? solves the read receipt proliferation problem
+pid: d261d5e0-df97-4d6a-8c16-6f74379ba4fa
+body: |2-
+  Some forks are evergreen, and some are only for responding.
+  The latter kind should be deleted recursively* when their forkee has been deleted.
+  (*Exception: leave in place anything multiply contained,
+  unless the other container is also being deleted in the same save.)
+  The user should be able to choose
+  whether such collection is automatic or needs their approval.
+
+  If a forker has multiple dependent fork relationships,
+  only once they are all broken (i.e. once the forkee has been deleted)
+  would the forker be a candidate for automatic removal.

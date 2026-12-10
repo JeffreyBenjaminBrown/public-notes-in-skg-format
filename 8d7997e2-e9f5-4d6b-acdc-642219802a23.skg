@@ -1,0 +1,16 @@
+title: the recursive connection would be my commonest reason
+pid: 8d7997e2-e9f5-4d6b-acdc-642219802a23
+body: |2-
+  "Sorted further in" would be 'x (/ ...) y'. It would stay true when
+  someone later moved y deeper, or put a new category between. A
+  plain 'c contains y' would break then. I would write an exact
+  'contains' only where the exact place mattered.
+contains:
+- 32355a4f-6f67-4b5f-8f7d-333667744f72
+forks:
+- e8fa7c86-2709-4f1d-9f20-5dbcb07f5c1a
+attribution:
+  original: e8fa7c86-2709-4f1d-9f20-5dbcb07f5c1a
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 590190119e53e7adb5aa6650d65e89df67380108
