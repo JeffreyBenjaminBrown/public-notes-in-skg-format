@@ -1,0 +1,7 @@
+title: the follow relationship
+pid: cc18f62b-c35b-46b2-8f00-9b3cfb7a1af9
+body: |2-
+    (A note to technical audiences: Skg forks are almost completely different from git/vcs forks.)
+    You might grow a body of knowledge similar to one I want to grow -- how to make music, the meaning of life, what's up with airline food. I might want to keep some but not all of the ideas you collected, and I might want to include my own. You might know about me, or not. Forking is for this.
+    To fork a node E (the forkee) in skg is to keep a distinct node R (the forker) that co-evolves with it. Usually, probably, their authors will be different. The forkee's author need not know about the forker. The forkee  can fork the forker back. R can fork many distinct nodes at once.
+    Author A would choose to have their node R fork another node E because it benefits them. The benefit is that a view of R will show A things in E that have not yet been integrated into A's knowledge garden. Every time a new node N is added to E's contents, N will show up in the view of R as "unintegrated content from E", until A either integrates it or hides it. To integrate it is to add it to the content of some container that A owns -- often R itself, but not always.

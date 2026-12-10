@@ -1,0 +1,24 @@
+title: 'behavior change : include forkward in more traversals'
+pid: 7f079dc3-3d13-4f3d-8608-c8d19e29a908
+body: |2-
+  The traversal containerward to find diffview roots should pass through mirrors:
+  it really traverses in the (container + forker + forkee) directions.
+  And the recursive operations should similarly pass through forks.
+  That is, if I try to mark 'processed' all my marks in a subtree,
+  that request should reach nodes of mine even when they are only reachable
+  by traversing through a node of yours, assuming the traversal
+  is only (content + forker + forkee)ward (plus propagating through
+  any folders it already propagates through).
+
+  So, too, should a recursive source change, and a recursive delete.
+  For instance suppose there is:
+  #+begin_example
+    - (me) x
+    -- its forks
+    --- (you) x'
+    ---- (you) y
+    ----- its forks
+    ------ (me) y'
+  #+end_example
+  If I run a recursive source change or a recursive delete from x,
+  it should reach y'.

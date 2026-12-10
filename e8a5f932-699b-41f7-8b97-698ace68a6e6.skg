@@ -1,0 +1,12 @@
+title: import and improve the docs
+pid: e8a5f932-699b-41f7-8b97-698ace68a6e6
+body: |2-
+  I want to revise the docs.
+  They are currently scattered, overlong in places and wild-eyed.
+
+  Please (have someone) ingest the README, docs/ and coding-advice/ into skg-system,
+  in such a way that they are reexportable to the same spots.
+  That is, we're changing the format the docs live in from now on.
+  The format change is implemented already, but I never did it.
+
+  Then, please do whatever feels reasonable to check that the result lost nothing.

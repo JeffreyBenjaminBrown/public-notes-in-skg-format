@@ -1,0 +1,10 @@
+title: new justifications should generate notifications
+pid: 06d3c14c-3d0a-4baa-9f3d-8a2680131363
+body: |2-
+  If you have hidden (would delete) something of mine,
+  and I have processed that hide,
+  and you then add another reason for hiding it,
+  there should be a notification for me about that
+  (as a herald on the hidden thing,
+  and/or some subset of its ancestors --
+  e.g. the hidden folder should probably sum all such novelties).

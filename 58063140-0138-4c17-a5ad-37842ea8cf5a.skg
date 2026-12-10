@@ -1,0 +1,4 @@
+title: Giving X11 access to a container gives it nearly everything.
+pid: 58063140-0138-4c17-a5ad-37842ea8cf5a
+body: |2-
+  Can see all windows, log all keys.

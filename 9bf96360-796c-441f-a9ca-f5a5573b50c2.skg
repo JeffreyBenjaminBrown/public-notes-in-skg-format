@@ -1,0 +1,16 @@
+title: Please refactor to make dev easier.
+pid: 9bf96360-796c-441f-a9ca-f5a5573b50c2
+body: |2-
+  TODO/problems.org lists lots of problems you've noticed.
+  Look at that, and the codebase, and my in-skg notes on skg,
+  and do all the completely safe things you consider most important.
+  The goal is not features, nor working through problems.org;
+  it is to make the codebase easier for you to work with.
+  Anything that increases the code's
+  clarity (as complex as refactoring types, or as simple as improving names)
+  or modularity, or decreases its redundancy, is good.
+  Doubtless many other things would be good, too.
+  Feel free to use up to 15% of my weekly usage
+  (I'm at 5% used and maybe 1.5 days into the week right now, so up to 20%).
+contains:
+- 6e8f77d7-f445-4604-854b-b1233a91ec7b

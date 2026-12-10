@@ -1,0 +1,10 @@
+title: Tab completion extends the search string however is mandatory.
+pid: b02929ae-5fd2-47d4-86f6-b88e05f2f78d
+body: |2-
+  If the user types a and all substrings starting that way
+  continue "x", whether or not "ax" is itself a title,
+  it extends that far. If it's not a title, after it appears
+  "(does not exist yet)". The user can press Enter here,
+  to make it exist. (If they were searching, they go there;
+  if they just wrote a link, the link appears, and then
+  they are taken to the new, empty node it refers to.)

@@ -1,0 +1,5 @@
+title: minimal spanning view of unprocessed followeds
+pid: f333b24f-41ff-48a6-a5dd-879c7f29e4a3
+body: |2-
+  The min sv prunes branches that would not reveal an unprocessed follow --
+  showing them but not beyond.

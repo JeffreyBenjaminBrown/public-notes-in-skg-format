@@ -1,0 +1,7 @@
+title: I guess 'deeper' could be represented with "> 1"
+pid: ac86c25c-8ef6-4629-bd3f-fe4eac83d3c0
+body: |2-
+  /.. should just mean recursive content.
+  /(.. > 1) would mean more than one hop in that direction.
+  The same could apply to bigger traversals:
+  (/ + fork)(.. > 1).

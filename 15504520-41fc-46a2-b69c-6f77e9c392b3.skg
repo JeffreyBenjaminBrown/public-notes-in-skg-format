@@ -1,0 +1,7 @@
+title: a language for describing|computing view properties
+pid: 15504520-41fc-46a2-b69c-6f77e9c392b3
+body: |2-
+  In addition to the [[id:6d725b8e-2aeb-4e3a-a3a3-f385ffb37239][graph property language]], introduces viewnode concepts:
+  parent, grandparent, root, leaf, children,
+  grandchildren via some child, all grandchildren,
+  filtering a branch traversal by {homeskgrep, folder types, write-protection, ...}

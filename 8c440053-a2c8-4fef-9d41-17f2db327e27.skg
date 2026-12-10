@@ -1,0 +1,8 @@
+title: Most kinds of forest should traverse through mirrors.
+pid: 8c440053-a2c8-4fef-9d41-17f2db327e27
+body: |2-
+  There might be a good case for certain exceptions,
+  but I haven't thought of one so far.
+  For instance, the user sometimes requests a containerward forest.
+  That thing should traverse not just in the containerward
+  direction, but also in any mirrorward direction.

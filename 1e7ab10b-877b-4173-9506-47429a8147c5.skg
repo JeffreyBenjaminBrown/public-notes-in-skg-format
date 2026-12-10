@@ -1,0 +1,18 @@
+title: functionality I would want, most useful first
+pid: 1e7ab10b-877b-4173-9506-47429a8147c5
+contains:
+- 965f6f78-3ab6-421f-aab0-9ac23b942e51
+- 14d57e80-c46d-470b-abc1-a21da12d30f3
+- 46b17c1b-0681-4d8d-98ec-dae60066b4cf
+- 9bafc018-0180-4f1c-a29c-2e6d9bbd418f
+- ec68daeb-f4cb-49bd-8584-002053f28a1d
+- d2bbe67b-4764-4582-9223-2402bb6b5703
+- 4e92adf4-cb97-4ec7-b489-135f284e49d6
+- 1cdc2080-7407-4a48-9ad3-0a4da77366db
+forks:
+- d92bb1db-7566-473d-b870-202f4bad1171
+attribution:
+  original: d92bb1db-7566-473d-b870-202f4bad1171
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: a238501278b71bafa75faa1d51ca58dba0836888

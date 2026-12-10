@@ -1,0 +1,6 @@
+title: Responses should be connected to what prompted them.
+pid: 209b171b-7102-475e-82ab-c0fd959d7ad2
+body: |2-
+  If I send you mail, and you act on it, don't report about it in some other channel.
+  Your report can go in my inbox or not (maybe some containerward ancestor goes in instead).
+  But your report should be somehow reachable from the mail that prompted it.

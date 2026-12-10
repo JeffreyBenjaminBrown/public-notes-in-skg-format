@@ -1,0 +1,13 @@
+title: '? which skgrepos'
+pid: 040811be-0081-4332-8c26-e7d5cd3b93df
+body: |2-
+  Which skgrepos would I organize?
+  If the private ones too: would I be allowed to read them, and
+  which private skgrepo of mine would hold the forks?
+forks:
+- 790752db-646f-42a8-8b6e-f2e50673e40c
+attribution:
+  original: 790752db-646f-42a8-8b6e-f2e50673e40c
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 086e6f5c1b0989cb604d1b4753959be65a08768e

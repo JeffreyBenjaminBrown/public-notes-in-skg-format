@@ -1,0 +1,13 @@
+title: I want to be able to justify hides, too!
+pid: f061c114-e0b5-4255-b8db-eb05bcd94c4f
+body: |2-
+  Where something one hid is shown,
+  one should be able to insert a 'justifications' folder,
+  just like one can insert the aliases folder, empty at first,
+  fillable with nodes, relationships, and even a new thing I'm inventing now,
+  recursive connection: 'x contains some y1 such that y1 contains some y2 such that ... such that yN contains y, for some value of N',
+  abbreviated (rec: _ contains _, x, y).
+contains:
+- e8fa7c86-2709-4f1d-9f20-5dbcb07f5c1a
+forks:
+- 1540417e-c044-4701-b530-2964033688aa

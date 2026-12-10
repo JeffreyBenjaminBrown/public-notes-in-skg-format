@@ -1,0 +1,6 @@
+title: introduction
+pid: 5551d7d3-a87d-4841-a974-83af6a5e5a44
+body: |2-
+    Writing is more than geometry, but the geometry of most human writing now and throughout history relies on only four concepts: "title" text, "body" text, the "contains" relation and the "mentions/links" relation. You use them all the time, but I will briefly formally define them.
+
+    The skg (shareable knowledge gardens) format adds only two more relations. The resulting data model permits writers to grow knowledge together without being constrained by each others' choices.

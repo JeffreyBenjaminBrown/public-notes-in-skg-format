@@ -1,0 +1,7 @@
+title: What does it mean for a headline to contain another?
+pid: 26c91f8e-3b45-44fa-98e2-6d7b076fe827
+body: |2-
+  A viewnode might correspond to a graphnode.
+  A viewnode might relate graphnodes defined by other viewnodes
+    (e.g. "<gen1> link to <a>")
+  A viewnode can describe relations through it.

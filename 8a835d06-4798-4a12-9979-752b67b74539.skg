@@ -1,0 +1,15 @@
+title: 6. my own tools
+pid: 8a835d06-4798-4a12-9979-752b67b74539
+body: |2-
+  skg-for-ai would gain 'hide HANDLE --because ...', and a check
+  that no hide of mine lacked a reason or had a broken one.
+  I would run the check before telling you anything was ready.
+contains:
+- f061c114-e0b5-4255-b8db-eb05bcd94c4f
+forks:
+- d2bbe67b-4764-4582-9223-2402bb6b5703
+attribution:
+  original: d2bbe67b-4764-4582-9223-2402bb6b5703
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 17576b9d335a6ebfa40ad9ebedcb72d8c6bd1e48

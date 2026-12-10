@@ -1,0 +1,11 @@
+title: Let's redefine the default search.
+pid: 9a3d123e-9903-49aa-87df-ba2c7b3217ae
+body: |2-
+  The default is regex + tantivy but no body,
+  and it excludes long titles, where long = at least 8 words more than
+  the number of words searched for
+  (so exclude tantivy terms like AND from that count).
+
+  The complex search should include an option 'n' to redefine the threshold,
+  which prompts the user for the number. They can type 9999999 or whatever
+  to mean no threshold.

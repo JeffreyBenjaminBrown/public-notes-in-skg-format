@@ -1,0 +1,7 @@
+title: Each node should carry creation and last modification dates.
+pid: 461d085f-4d2b-4da4-b25b-2e135aadeb40
+body: |2-
+  A mailbox as a flat list of messages is annoying.
+  A better mail format might be to order the topics
+  about which we are talking,
+  let the reader search for your latest additions.

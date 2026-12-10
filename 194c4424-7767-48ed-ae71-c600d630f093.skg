@@ -1,0 +1,5 @@
+title: Trust claude's commit messages in the KG.
+pid: 194c4424-7767-48ed-ae71-c600d630f093
+body: |2-
+  Or ask for proof: "How can I easily see what happened here
+  (unstaged changes) and why it is good?"

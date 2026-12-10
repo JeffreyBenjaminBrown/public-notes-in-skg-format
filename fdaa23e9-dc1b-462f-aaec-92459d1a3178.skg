@@ -1,0 +1,10 @@
+title: the idea
+pid: fdaa23e9-dc1b-462f-aaec-92459d1a3178
+body: |2-
+  These were once called "read receipts", but they evolve, so this name is better.
+  Even just "I'm on it", "it's done", "I read it" etc. are crucial.
+  I should be able to read my mail to you and find out where it led you.
+  Prepend such a "progress statement"
+  to (at least) each top-level mail item's content nodes.
+contains:
+- b752e5c9-85d9-4474-8d91-b22a645a893e

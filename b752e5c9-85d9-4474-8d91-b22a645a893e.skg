@@ -1,0 +1,6 @@
+title: why not instead mark the branch's title
+pid: b752e5c9-85d9-4474-8d91-b22a645a893e
+body: |2-
+  If I create F to fork your N, and you then edit N's title,
+  I am likely to gloss over a one-word difference in the title,
+  whereas I won't miss that it contains unintegrated (into my graph) content.

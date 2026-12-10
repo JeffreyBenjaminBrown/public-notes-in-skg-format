@@ -1,0 +1,13 @@
+title: is a branch read by the view, or by the graph?
+pid: ce7238d5-094d-4271-848b-693144b11f12
+body: |2-
+  Default: by the graph. See [[id:52028e5a-044c-4aec-8101-f5353a8b8054][a branch by the view, or by the graph]].
+contains:
+- 134561f8-7498-452c-8632-34b6797d4ffd
+forks:
+- 05367365-f31a-42ee-b923-c376b95ca7ef
+attribution:
+  original: 05367365-f31a-42ee-b923-c376b95ca7ef
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 16b90ed3cd8a94e50d7faec8df303285e254b0df

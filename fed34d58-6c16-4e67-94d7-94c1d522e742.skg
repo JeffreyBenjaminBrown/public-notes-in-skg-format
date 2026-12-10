@@ -1,0 +1,7 @@
+title: abutting parens and asterisks in titles
+pid: fed34d58-6c16-4e67-94d7-94c1d522e742
+body: |2-
+  Parens adjacent to a word or paren group* explain or modify it.
+  And the starred kind of paren group can be made
+    to make it easy to call out,
+  and the explainer could include read instructions.

@@ -1,0 +1,15 @@
+title: use git commits
+pid: 84c70f12-7d43-4816-977d-fd0d5e7896df
+body: |2-
+  From a processed record we should be able to recover:
+  - the author doing the processing (implicit)
+  - the node that was processed
+  - the context within which it was processed
+    (because it might deserve to be hidden in one context and not another)
+  - the commit of the skgrepo it came from when it was processed
+  - maybe a [[id:124c5461-3648-4bcd-81fc-7340373d4071][v-kv list]]. (Not sure how it'd be used, but it's cheap.)
+
+  It is possibly bad that the fork that contained the processed node
+  is not recorded.
+contains:
+- c37f8e12-417b-40d9-af9e-1b3a63420669

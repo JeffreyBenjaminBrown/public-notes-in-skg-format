@@ -1,0 +1,10 @@
+title: 'bug : home herald now says ''home'' and parens'
+pid: 453340f5-af0d-4902-8e4f-759f2bf16773
+body: |2-
+  It used to show "<home symbol>:<repo>".
+  (I can't type that home symbol; it's just one character.)
+  Now it shows "<home symbol>:(home <repo>)".
+  That's more noise than we need.
+
+  Note that fixing this might interact with the way
+  attributions are shown.

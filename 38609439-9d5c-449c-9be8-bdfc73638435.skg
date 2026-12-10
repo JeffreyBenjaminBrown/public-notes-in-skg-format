@@ -1,0 +1,7 @@
+title: no private rels from public nodes
+pid: 38609439-9d5c-449c-9be8-bdfc73638435
+body: |2-
+  Privacy of IDs and number of hidden rels is not so important as to warrant
+  sourcing relationships in other repos.
+  A user without the referenced data can just see hideable tombstones,
+  or a count, or nothing.

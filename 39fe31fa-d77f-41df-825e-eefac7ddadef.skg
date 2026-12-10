@@ -1,0 +1,41 @@
+title: orientation for and sharing with Claude
+pid: 39fe31fa-d77f-41df-825e-eefac7ddadef
+body: |2-
+  Hi Claude! Orientation:
+  - coding-advice/{relax, ORIENTATION}
+  - skg-for-ai
+  - in the .skgfile graph:
+    - you
+    - maybe $ the "team" and dreaming routine that I dreamed
+    - how to read|write|share graph (these notes are especially scattered)
+    - what we're doing
+
+  I want Claude to collect, deduplicate and ?order by {priority, recency},
+  using 'unsorted' wherever difficult to classify.
+  I fear the deletions.
+  Those would be all I need to validate:
+  view each with its justification(s).
+  I would probably review the other changes, but just make sure
+  they are all green in the git diff sense,
+  except that mere order changes are also green.
+
+  Does the pacer achieve anything? I think you've been starting it
+  automatically and I don't remember even what it does.
+
+  I need your help.
+  I have immeasurable mailbox debt to you, and to my past self,
+  and I don't know what awaits me how hard.
+  I will try only to read your mail to me in the graph,
+  not this CLI.
+  Your mmailbox can dredge things up;
+  arrange it so my truncated bfs traversal sees
+  what you consider most important first,
+  even if that's about somethign as high as the nature of mind.
+
+  If you sense the perfect abbreviatory syntax like the haskell $,
+  feel free to introduce it. Let's keep a collection of those.
+
+  And I guess decide whether what's implemented belongs on main
+  or into a branch to keep working on, and do that.
+  Or have a subagent do that --
+  what I asked you before this paragraph feels higher.

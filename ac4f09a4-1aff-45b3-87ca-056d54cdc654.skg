@@ -1,0 +1,6 @@
+title: diff view stuff
+pid: ac4f09a4-1aff-45b3-87ca-056d54cdc654
+body: |2-
+  - [[id:7f079dc3-3d13-4f3d-8608-c8d19e29a908][beahvior change : include forkward in more traversals]]
+  - [[id:723c33df-315c-4271-aa79-b10650f018fc][bug : diffview ops are slow]]
+  - [[id:25cf66bd-5f70-4552-8d1f-597a08dbc81c][bug : changes getting skipped in the diff view]]

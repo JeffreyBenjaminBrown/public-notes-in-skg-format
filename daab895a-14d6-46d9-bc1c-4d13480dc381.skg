@@ -5,3 +5,5 @@ body: |2-
     gh auth login
     tools/team/pacer.sh pause
     tools/team/push-graphs-to-github.sh
+hides:
+- aa9d69fa-055f-423a-80f2-ff33f9577ced

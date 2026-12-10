@@ -1,0 +1,10 @@
+title: Topics should be searchable for new content.
+pid: 5a6ef826-6614-4251-82a2-2af7cf9f2d13
+body: |2-
+  It takes two pieces of information to run a 'new content' search:
+  the node to search contentward from, and a timestamp.
+  A pruned content view (ala the diff view) is created,
+  pruned to reveal all the new content, which is heralded NEW
+  (in the same font diffed content is heralded different).
+  By default, that set-to-reveal includes only other authors,
+  but a variant (option, whatever) lets you include things you yourself made, too.

@@ -1,0 +1,19 @@
+title: structure the mentioners
+pid: 55323ac3-3b8c-49cb-b5db-a40f3c89ae8c
+body: |2-
+  Mentions will need structuring from the mentioned's view.
+
+  This problem feels similar to integrating followed content.
+  When N mentions M, M's author ought to be able to say (from M?)
+  "In [context] I view this mention from [other place(s)]" or "I do not view it".
+
+  The mentions herald should show the unintegrated as an interesting numerator
+  over the total.
+  Mark the link processed and it gets foldered
+  (pruned, i.e. no drawn children, by default) that way in the mentions view.
+  Distinct folders for links processed without integration and ones processed
+  with integration from that context.
+
+  Processed mentioners are all pruned into an 'and some things mention it'
+  tombstone-like viewnode, which can be extended to reveal them on request,
+  exactly like I [[id:e62bdb01-e4ce-4573-856f-5ae60a111bc8][intend for folders of hidden stuff.]]

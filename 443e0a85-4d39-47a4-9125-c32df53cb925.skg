@@ -1,0 +1,14 @@
+title: '? the record in my fork only'
+pid: 443e0a85-4d39-47a4-9125-c32df53cb925
+body: |2-
+  Would you want that: nothing kept on your side after you delete?
+  (See [[id:57f7f3cd-72c0-4997-a30f-606a958df5a2][where the record would live]].)
+contains:
+- 4b9ce0fc-1ad5-4687-a99d-376519bbcbe9
+forks:
+- cfccf08d-a9b6-48d2-8434-b830b7b33dfb
+attribution:
+  original: cfccf08d-a9b6-48d2-8434-b830b7b33dfb
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 4d84be0d09d212f6914b89ff85aa585538ca6fe9

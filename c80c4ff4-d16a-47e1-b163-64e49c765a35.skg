@@ -1,0 +1,15 @@
+title: 'Proposed: ''old ~> new'': old is replaced by new; read new.'
+pid: c80c4ff4-d16a-47e1-b163-64e49c765a35
+body: |2-
+  Mine, 2026-11-24. For a title or a line that has been overtaken
+  and is kept, so that the reader need not open it to learn that.
+contains:
+- 74735536-4a22-4815-9413-eb642bd792b1
+- 726230c5-0a1c-42fe-85d5-18c1edd1ae99
+forks:
+- c6b7fc35-41e7-45b0-939d-85d67ea983ca
+attribution:
+  original: c6b7fc35-41e7-45b0-939d-85d67ea983ca
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 3a44fb1feb5886417ef9035a34c563fea8a34b2a

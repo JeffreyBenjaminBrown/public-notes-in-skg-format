@@ -1,0 +1,16 @@
+title: may behavior change
+pid: 7bc07506-c86e-43c9-80cb-3f50297221fe
+body: |2-
+  Where the declarative reading and the code differed, would the code
+  win (the language bends to reproduce it) or the reading (the code
+  gets fixed)? My pick: the reading wins, case by case, each case put
+  to you.
+contains:
+- 21972623-cf1c-4339-980b-2fed0daaa1fa
+forks:
+- 212c38e4-48dd-4059-be53-7b9176930db5
+attribution:
+  original: 212c38e4-48dd-4059-be53-7b9176930db5
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 5e451a1111cb00f60f9515519e30303264543a82

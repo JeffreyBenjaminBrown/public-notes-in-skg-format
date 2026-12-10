@@ -1,0 +1,6 @@
+title: v-kv list
+pid: 124c5461-3648-4bcd-81fc-7340373d4071
+body: |2-
+  A v-kv (value, key-value pair) list is a list whose elements are either
+  standalone values or key-value pairs. It can be represented in text
+  as a comma-separated list, where keys and values are separated by colons.

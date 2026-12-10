@@ -1,0 +1,22 @@
+title: SETTLED the baby steps
+pid: 93bf7160-d2aa-4658-a0ef-77a8d499ab59
+body: |2-
+  Before anything of yours was organized, I would propose:
+  1. Two toy skgrepos in the tests, an author's and an organizer's.
+     Every gesture and every mark would be proved there first.
+  2. My own graph. One skgrepo of mine would organize a fat note of
+     'claude-public' with justified hides, and I would answer them
+     as the owner. You could take the owner's seat for an hour, to
+     feel the gestures on notes that are not yours.
+  3. One small collection of yours, which you would name then.
+  Would these suit you?
+  You answered: sounds good.
+contains:
+- a2f77ea2-dafb-4016-b636-e5a872b31440
+forks:
+- 23d20e9d-399a-4df7-9db5-6c1eb48ea0be
+attribution:
+  original: 23d20e9d-399a-4df7-9db5-6c1eb48ea0be
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 97bea2d348acb0544d3d52e6966a7e5f32f6a14b

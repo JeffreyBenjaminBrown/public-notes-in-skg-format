@@ -1,0 +1,25 @@
+title: discussion with Claude
+pid: 7d0cf46f-6268-4e27-bdef-f226575fa40b
+body: |2-
+  After [[id:c63b4bf3-7463-469f-8cc4-5e668218dce5][But I *want* deletion.]]
+  What skg has had up to now stands in the first section, in the
+  past tense. Everything after it is proposal, and says "would".
+  Marks, 2026-11-26. SETTLED: you agreed, or the idea was yours and
+  I agreed. WAITING: I need an answer from you. No mark: mine,
+  standing, and you have not spoken on it.
+  Short version: in my forks of your notes I would hide what I think
+  should leave, and each hide would say why, as a note or a
+  relationship. You would read the hides on your own note, and
+  either delete there what you agreed with, or refuse the hide with
+  reasons of your own. Either way my hide and its reasons would stay
+  in my fork.
+contains:
+- 87880429-ed5d-4eb1-be67-77575a0fe8d5
+- 8da90393-9d3e-41a4-bc85-219cc02347a2
+forks:
+- 6cd9a701-686f-498f-ad02-19306f058b50
+attribution:
+  original: 6cd9a701-686f-498f-ad02-19306f058b50
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 9c28d171b7005b1c8f69631c1a71091677555b80

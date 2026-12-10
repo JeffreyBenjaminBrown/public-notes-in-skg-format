@@ -1,0 +1,19 @@
+title: in the file
+pid: 47acc614-26e6-478a-a016-f231b3715107
+body: |2-
+  It would be as you imagined it: the hider's file would list what
+  it hides, and under each, its reasons.
+  A reason would be a note's ID, or a tuple: the relation, then its
+  members. A tuple would name your originals, not my forks. How it
+  would then be read is in
+  [[id:a4e81638-a544-4d2a-8019-0de926512c6d][reading a reason through a perspective]].
+contains:
+- 30ebf89c-2b1c-4901-a071-fd8429d9a02b
+- 46b9b998-ad19-401a-b53b-2f4225ffb649
+forks:
+- 2024fdf7-bc83-456c-8aa3-0a1f11a9a483
+attribution:
+  original: 2024fdf7-bc83-456c-8aa3-0a1f11a9a483
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 17576b9d335a6ebfa40ad9ebedcb72d8c6bd1e48

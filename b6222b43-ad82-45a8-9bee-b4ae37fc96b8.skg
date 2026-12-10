@@ -1,0 +1,10 @@
+title: weird x-files stuff
+pid: b6222b43-ad82-45a8-9bee-b4ae37fc96b8
+body: |2-
+    I won't even pretend to have processed your result but I think I'm using your code, thanks.
+
+    Search doesn't
+    seem to default to AND between words. I searched "human ai" and should see a node -- I'm sure I have
+    one -- with just those terms or synonyms thereof; I guess order thereafter by the quantity of new
+    information in each additional term, least first -- so "comparing $ human, ai" would be valid, and
+    very close to "human & ai" because yes.

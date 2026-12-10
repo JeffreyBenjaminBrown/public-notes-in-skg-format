@@ -1,0 +1,12 @@
+title: '[[id:46ebfa5c-7ad0-4045-b974-350e656e1345][rank]] feels unnatural. Privacy is not numeric, should be graphlike.'
+pid: 3c351416-4c09-4f82-91e9-df2a2df8c428
+body: |2-
+  One could define restriction via an org tree in which
+  special nodes, marked something like "<<skgrepo:>>" name a skgrepo,
+  and the others do nothing but group or otherwise talk about them.
+  One special tree defines their privacy order.
+  (It should be called their privacy order, not just their order.)
+  Other trees can be made containing them too, for purposes of defining
+  restrictions: "show me only the things at this branch",
+  or "show me the things at [this branch excluding these subbranches,
+                             and this branch excluding these]".

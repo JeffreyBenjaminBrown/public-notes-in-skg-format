@@ -1,0 +1,19 @@
+title: title, body, and the containment relationship
+pid: 0338eed6-b3d9-4831-a4fa-0e8875b4c4e5
+body: |2-
+    Most literature and most of the internet look like this:
+    ```
+      - thing (e.g. the title of a book or webpage)
+      maybe some words
+      -- section (e.g. a chapter)
+      maybe some words
+      --- subsection
+      maybe some words
+      ...
+      --- subsection
+      maybe some words
+      -- section
+      maybe some words
+      ...
+    ```
+    When you divide something, you create a tree. Almost all documents on earth are trees, where each node of the tree contains a mandatory title and some optional body text. Call the relationships that define the tree "containment". A node can play both roles in the containment relationship: it can be a container, and it can be content.

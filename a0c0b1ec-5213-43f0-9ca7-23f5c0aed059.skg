@@ -1,0 +1,6 @@
+title: Does the query monad obscure efficiencies?
+pid: a0c0b1ec-5213-43f0-9ca7-23f5c0aed059
+body: |2-
+  e.g. in
+    closure  :: (a -> Q a) -> a -> Q (a, Int)            -- everything reachable, with its distance
+  the queries look like they run independently.

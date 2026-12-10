@@ -1,0 +1,17 @@
+title: Content should inherit hides from visible* containers.
+pid: 7085e070-e21b-4d5c-9a3a-821eb2a5b6ba
+body: |2-
+  That is, from containers apparent in the content's view-ancestry.
+
+  Things that N hides should be hidden not just hidden in views of forks of N,
+  but in forks of all of N's descendents visible in the buffer as such.
+  That is, suppose N contains M contains O, and N hides H.
+  Then in a view like this:
+
+  #+begin_example
+    - M
+    -- N
+    --- O
+    ---- its forks
+         // H is hidden from every fork that might appear here
+  #+end_example

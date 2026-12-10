@@ -1,0 +1,13 @@
+title: a language for describing|computing graph properties
+pid: 6d725b8e-2aeb-4e3a-a3a3-f385ffb37239
+body: |2-
+  Maybe all we need is
+  - for every
+  - there exists
+  - variables
+  - such that
+  - properties of nodes ("has title _, has alias _")
+  - not, and, or
+  - equality and the inequalities
+  - relationship expressions on variables ("n contains c")
+  - set cardinality

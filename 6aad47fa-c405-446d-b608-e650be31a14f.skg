@@ -1,0 +1,32 @@
+title: Which knowledge graph apps could do Skg?
+pid: 6aad47fa-c405-446d-b608-e650be31a14f
+body: |2-
+  - written-ish
+    I believe all the good knowledge graph software represents containment and links
+    -- docs subdivide as trees and can hyperlink to branches of other docs.
+
+    Skg is like sharing obsidian graphs, except:
+
+    - Most knowledge bases are linked forests:
+      if you ignore links and consider only containment, the nodes form a DAG.
+      (A node might be a book, or a chapter of that book, or a subchapter,
+      etc. all the way down.)
+      In skg, containment is just another kind of relation.
+      Something can be contained in multiple things.
+      Even circularities are legal, albeit maybe a bad idea. (I don't use them.)
+    - In skg you can fork a node. Among other motivations,
+      forking enables you to add (make it contain) a response.
+      Forking is a third relationship.
+    - One node can hide another. This is what allows you to "delete"
+      content from someone else's graph: You fork what contains it
+      and explain to skg not to show you the one you deleted.
+  - less so
+    For a knowledge graph app to be able to do skg, it must be that
+     (it has a plugin system that makes it possible that):
+    - Every section, subsection etc. of every document,
+      as well as the document as a whole, can be given arbitrary metadata.
+    - How display works can be modified.
+      The metadata must be hideable.
+      Overlays the user can't edit must be possible.
+    - How saving works can be modified.
+    - How search works can be modified.

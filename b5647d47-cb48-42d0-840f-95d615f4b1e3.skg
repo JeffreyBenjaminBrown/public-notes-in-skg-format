@@ -1,0 +1,5 @@
+title: Tab-complete from across but not from within tokens.
+pid: b5647d47-cb48-42d0-840f-95d615f4b1e3
+body: |2-
+  A token "nmas" will not be offered from "as",
+  but "justice & love" will be suggested from "love".

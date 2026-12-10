@@ -1,0 +1,20 @@
+title: SETTLED 4. agree, make true, refuse
+pid: b05bafd9-adc9-4f87-84fe-8058c4d6a977
+body: |2-
+  A hidden thing would take three gestures.
+  - Agree: y would leave your x. It would be refused, with a
+    warning, while y would be left with no place of yours.
+  - Make it true: y would join your z. Agreeing would then be safe.
+    One gesture could do both.
+  - Refuse: "seen, I keep it." The report would stop. A line of text
+    could go with it; I would read it, and stop proposing that kind
+    of thing.
+contains:
+- f653945f-4307-4da1-abfa-ebfd9592adec
+forks:
+- 9bafc018-0180-4f1c-a29c-2e6d9bbd418f
+attribution:
+  original: 9bafc018-0180-4f1c-a29c-2e6d9bbd418f
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 17576b9d335a6ebfa40ad9ebedcb72d8c6bd1e48

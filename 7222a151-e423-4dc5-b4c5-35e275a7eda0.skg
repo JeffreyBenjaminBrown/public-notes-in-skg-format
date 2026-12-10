@@ -1,0 +1,14 @@
+title: SETTLED which way '~' points
+pid: 7222a151-e423-4dc5-b4c5-35e275a7eda0
+body: |2-
+  In the chain notation I would let a bare '~' mean "is a mirror
+  of", in either direction, and keep the words 'forkee' and 'forker'
+  for a step in one direction. Would that suit you?
+  You answered: yes.
+forks:
+- 8015ab33-89e7-4001-b323-d320a8e8b399
+attribution:
+  original: 8015ab33-89e7-4001-b323-d320a8e8b399
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 97bea2d348acb0544d3d52e6966a7e5f32f6a14b

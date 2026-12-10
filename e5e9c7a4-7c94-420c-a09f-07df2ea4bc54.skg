@@ -1,0 +1,5 @@
+title: the mention relationship
+pid: e5e9c7a4-7c94-420c-a09f-07df2ea4bc54
+body: |2-
+    The internet uses links. Books use citations, which take more work to follow. They are functionally the same: They both pair a way to find the thing they mention with some brief way to anticipate what it is. Formally, a link is an ID paired with a label, embedded in otherwise ordinary next. One node, the mentioner, mentions another, the mentioned. (I don't use the verb "mentions" because it is confusable with the noun "mentions". The noun is used to mean "mentioners" on social media).
+    Skg allows the text in a node's title, as well as its body, to contain any number of links.

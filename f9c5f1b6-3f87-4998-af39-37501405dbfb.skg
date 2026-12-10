@@ -1,0 +1,13 @@
+title: the idea
+pid: f9c5f1b6-3f87-4998-af39-37501405dbfb
+body: |2-
+  The server/ codebase has expanded by 2/5, from under 50k lines to almost 70k,
+  in under a month. That is not sustainable. Three questions:
+  - Why is it blowing up now?
+  - What is responsible for how much code?
+    - Which functionalities -- e..g saving, drawing, validation?
+    - Which cross-cutting kinds of work?
+
+  The functionalities could be measured by just counting lines
+  from the top of the call tree. Identifying cross-cutting kinds of work
+  will be trickier.

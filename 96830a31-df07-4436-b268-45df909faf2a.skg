@@ -1,0 +1,9 @@
+title: deduplicating the text of forks
+pid: 96830a31-df07-4436-b268-45df909faf2a
+body: |2-
+  Sometimes a forkee-as-such restates the bunch of its forker,
+  or vice-versa. If they are equal it should instead just say
+  <b's title, unchanged>, or <b's body, unchanged>'.
+  Both might appear, or only one, or of course neither if both things changed.
+contains:
+- d4cab8d3-1889-4f06-bc0d-b0b7c7357d4b

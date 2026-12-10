@@ -1,0 +1,6 @@
+title: yes, and make a 'dredge from git' function
+pid: 27644401-35e1-4867-aa7a-68b328091145
+body: |2-
+  callable from such a placeholder,
+  that brings the user to the last state of the raw .skg file
+  in the git history that contained the title and body.

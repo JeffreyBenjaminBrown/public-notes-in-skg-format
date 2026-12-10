@@ -1,0 +1,16 @@
+title: TODO ask Claude to critique this
+pid: cae1a8b0-cb26-41a5-9e1b-c3ee9dbb905a
+body: |2-
+  Re. [[id:6dac38f5-9d05-4a11-baaf-6055c5249260][quantum information sharing: the skg format]].
+
+  Please critique it granularly. That is, responding throughout,
+  not in one massive node.
+
+  Please write anything missing in it. That is, not just identifying
+  what's missing, but actually supplying text I could use.
+
+  Survey the notes about skg in skg to do this.
+  Especially the notes where I evangelize it.
+  Search "why AND skg", "skg AND evang.*" "skg AND motiv.*", etc.
+  Also the ingested docs (we ingested docs/ into the skg graph
+  earlier) have a lot about why skg is good.

@@ -1,0 +1,8 @@
+title: Multicontainment complicates processed marks.
+pid: 134561f8-7498-452c-8632-34b6797d4ffd
+body: |2-
+  If z is contained in both x and y, I might be viewing z in the x-context,
+  and not the y-context. z might be processed in one and not the other.
+
+  It seems reasonable, though, to follow the chain of containers
+  past the root until the first multicontainment (or cycle, or end).

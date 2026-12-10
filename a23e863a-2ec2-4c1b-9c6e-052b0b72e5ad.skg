@@ -1,0 +1,14 @@
+title: a picture often dominates a long text passage
+pid: a23e863a-2ec2-4c1b-9c6e-052b0b72e5ad
+body: |2-
+  (Claude's brain might not work this way, but) to me,
+  what I've written below is much easier to grok
+  than the equivalent verbal description [[id:e281b233-cca2-4b59-8310-f5e7b094306b][here]].
+    #+begin_example
+    - (claude) N
+    -- its flock
+    --- (mine bF) F
+    ---- H // claude marks this processed
+    - (claude) Z
+    -- H
+    #+end_example

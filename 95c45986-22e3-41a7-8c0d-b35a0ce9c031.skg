@@ -1,4 +1,4 @@
-title: don't send mail about mail.
+title: Don't send mail about mail.
 pid: 95c45986-22e3-41a7-8c0d-b35a0ce9c031
 body: |2-
   Rather than writing a new note to say "I responded in [other note]",

@@ -1,0 +1,10 @@
+title: Prepending is usually better than appending. Treat notes like stacks.
+pid: 33bfeb09-7bdd-466e-b454-af4b635138f0
+body: |2-
+  There are exceptions. A note might be a recipe, or a history,
+  or a priority list, or otherwise have some order that is worth respecting.
+  If it does, it should indicate that. (I often put a brief phrase the body,
+  e.g. "serial" or "alternatives", explaining how to read its content nodes.)
+  Barring some such indicator, assume a reader will process from the top.
+  This way earlier things that obsolete later things can say they do,
+  sparing the reader the pain of processing something only to later learn it is obsolete.

@@ -1,0 +1,17 @@
+title: Please adjust your reading instructions-to-self.
+pid: c8538352-9b85-4d6c-9786-8d86cfbaf55b
+body: |2-
+  The node this node contains was a top-level previously mailed item
+  from me to you. You responded in its object (what it mentions)
+  without attaching a read receipt to it.
+  (It's valid to do both of those,
+  but confusing if you do one and it's not the read receipt.)
+
+  You don't need to respond to it now;
+  I dug around and saw that it's done.
+  But please amend your instructions to be
+  sure you understand this in the future.
+  Maybe draw a full diagram:
+  mailbox before, mentioned before, mentioned after, mailbox after.
+contains:
+- 3a3e599e-7eda-4da7-855e-c5d86d4587c1

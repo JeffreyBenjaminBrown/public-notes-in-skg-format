@@ -1,0 +1,10 @@
+title: reading instructions
+pid: 3866b401-183f-4932-810d-54acd24492f5
+body: |2-
+  A node can include a number of reading instructions.
+  Ideally each would be reified in the graph,
+  and the user could quickly (right now there are too many steps)
+  create links to them.
+contains:
+- 7cfdc8b8-3bfc-4b75-a45e-3c3bdb212941
+- 56fbb445-df10-4e11-bb0d-7b3712eef212

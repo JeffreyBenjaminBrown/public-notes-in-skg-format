@@ -1,0 +1,8 @@
+title: To hide is to have processed without integrating.
+pid: 46c36173-0093-4f38-8ab6-2385520cfc1e
+body: |2-
+  If my N forks/follows your F, and F contains H,
+  and I mark H processed without having integrated it anywhere
+  (even into N), I am saying "I don't need H."
+  This has been called hidden, but we should change that to
+  'processed from the context of N without having integrated into that context'.

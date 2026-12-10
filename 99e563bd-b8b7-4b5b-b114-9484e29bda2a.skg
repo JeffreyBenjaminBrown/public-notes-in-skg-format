@@ -1,0 +1,8 @@
+title: Forks should by default duplicate title and body by reference.
+pid: 99e563bd-b8b7-4b5b-b114-9484e29bda2a
+body: |2-
+  It would be neat if, after the title, a good herald (handshake? wink?)
+  indicated that a node depended on another like that,
+  and if the user had a shortcut to copy the text
+  (in case they're afraid the other will delete it and don't want
+  to have to go through git to resurrect it if they need it later).

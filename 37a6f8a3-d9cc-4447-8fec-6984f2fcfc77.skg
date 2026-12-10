@@ -1,0 +1,4 @@
+title: skg-heralds-mode gets turned off if the user interrupts a save
+pid: 37a6f8a3-d9cc-4447-8fec-6984f2fcfc77
+body: |2-
+  that is, does something while it's saving (save again?)

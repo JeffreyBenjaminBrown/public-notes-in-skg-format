@@ -1,0 +1,18 @@
+title: SETTLED a reason added after a rejection
+pid: 27bc114d-13d4-444a-955a-f496968ee25e
+body: |2-
+  If I added a reason to a hide you had rejected, would you want to
+  see it? Your rejection could name the reasons it had seen, as
+  further members. A reason on my hide that it did not name would
+  be drawn as new, and the hide would return to the list of point
+  6. Without that, a rejection would close the hide for good.
+  You answered: yes.
+contains:
+- 35e4995b-f0b7-4344-993f-e51abadc079d
+forks:
+- a00fa7c1-be11-4f83-ad8b-4318d3e3e852
+attribution:
+  original: a00fa7c1-be11-4f83-ad8b-4318d3e3e852
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 97bea2d348acb0544d3d52e6966a7e5f32f6a14b

@@ -1,0 +1,20 @@
+title: shortcomings of doing skg in Obsidian
+pid: 06205741-7690-4530-a8cd-bb35ebe83e30
+body: |2-
+  These might be solvable within Obsidian.
+
+  Obsidian can tell you that one of mine mirrors
+  (with, presumably, some useful difference) one of yours,
+  but you'll have to follow the link yourself.
+
+  Suppose I have node R which contains node E,
+  and you "move" E. Moving it means that, for you,
+  R no longer contains E; instead something else does.
+  You and I see the same E, but now you see R'
+  in place of R.
+
+  In Obsidian, when you view R', you can see the metadata
+  that tells you you forked R. But to compare R and R'
+  you'll need to visually process separate views of each,
+  which are likely to be largely duplicative.
+  Skg puts them in one view and deduplicates.

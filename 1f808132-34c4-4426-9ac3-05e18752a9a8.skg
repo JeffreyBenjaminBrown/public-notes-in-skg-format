@@ -1,0 +1,11 @@
+title: validating [[id:1695eb1a-b0a6-4203-9202-7d4631060050][Saves]]
+pid: 1f808132-34c4-4426-9ac3-05e18752a9a8
+body: |2-
+  These operate on Saves (the class defined in the parse langauge).
+  It *seems* like they should all be expressible as:
+
+  - For every save s, some property holds.
+  - For the collection C of saves with the same gnid, some property holds
+    (e.g. they don't contradict each other on any field).
+  - If any save satisfies <property>, no other save should satisfy <property>
+    (e.g. if any is a merge, no other should exist).

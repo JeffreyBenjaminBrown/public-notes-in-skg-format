@@ -1,0 +1,8 @@
+title: search request
+pid: f99d5cc5-e851-44e4-af20-2a46a2d26050
+body: |2-
+  Search should be ranked by semantic distance.
+
+  Generalize terms -- if no (cats and anger), (beings and anger). Aliases are good indicators of the distances across which to generalize.
+contains:
+- 05c094e8-85dd-4562-b87f-5077b0334ad2

@@ -1,0 +1,5 @@
+title: 'appendix: IDs'
+pid: 5d93ad7b-c696-4674-ae0c-f2a8331f6da8
+body: |2-
+    For granular forking to be feasible, every node in the tree must have an ID. Most knowledge graph software does not currently give each section, subsection etc. of a document its own ID.
+    Skg permits a node to have multiple IDs. This is because one might merge two nodes. If one of their IDs vanished when they merged, and another node referred to the vanished ID, that referring node would be broken.

@@ -1,0 +1,4 @@
+title: 'appendix: multiple containment and cycles'
+pid: b01e1db0-7500-4ca3-9fad-4e306a8ac025
+body: |2-
+    Most knowledge graph software (Semantic Synchrony and Skg are the only exceptions I know of) do not permit a node to have more than one container. In skg, containment is just a way to connect two nodes. It is like an arrow, in that you can draw as many arrows as you want. I find multiple containment useful -- e.g. an article about economics in China might go under both economics and China. I have not seen a good reason to make cycles of containment, and it might be a bad idea (it could be confusing to a reader), but it is not illegal in skg.

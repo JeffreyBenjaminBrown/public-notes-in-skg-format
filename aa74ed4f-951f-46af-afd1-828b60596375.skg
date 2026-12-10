@@ -1,0 +1,7 @@
+title: dissimilarities between clients
+pid: aa74ed4f-951f-46af-afd1-828b60596375
+body: |2-
+  How the Neovim client differs from the Emacs one.
+  Every difference is a problem, unless noted otherwise.
+contains:
+- 2f7aff28-94b0-47b1-8619-d5ce55be653a

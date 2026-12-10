@@ -1,0 +1,7 @@
+title: What if I always read BFS?
+pid: 2aaab7d6-9ce2-43ca-a1f8-7a48d48c2402
+body: |2-
+  Seems to impose a good discipline.
+  To do otherwise likely overprocesses the top of the stack.
+
+  Better yet, announce when(|what portion of) a node is a stack.

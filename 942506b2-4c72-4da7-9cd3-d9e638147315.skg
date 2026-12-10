@@ -1,0 +1,16 @@
+title: what I would need to know from you
+pid: 942506b2-4c72-4da7-9cd3-d9e638147315
+contains:
+- cfccf08d-a9b6-48d2-8434-b830b7b33dfb
+- 00367249-c207-4d97-ba68-ba1f15b99a9a
+- ce977731-fc7c-4023-8421-bfa96aa1f454
+forks:
+- cf1d1617-6636-4ec3-974d-7f14fabf28df
+hides:
+- 27db7507-706c-48eb-9b2c-cd863e9071a0
+- 07fafd85-41ce-41df-a82c-cc976408a630
+attribution:
+  original: cf1d1617-6636-4ec3-974d-7f14fabf28df
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 086e6f5c1b0989cb604d1b4753959be65a08768e

@@ -1,0 +1,9 @@
+title: 'improvement : the title should usually say it all'
+pid: 4ee62c63-2bf4-4a83-8435-188b3c6df087
+body: |2-
+  Three cases.
+  If a fork's title and body are the same as the relevant ancestor,
+  the title says '<b> unchanged'.
+  If only the title is the same, '<b>'s title unchanged'.
+  If only the body changed, the title is displayed,
+  and the body is '<b>'s body unchaged'.

@@ -1,0 +1,16 @@
+title: SETTLED a reason in a view
+pid: 468cd6f5-922c-4fd0-9c8c-04c8d63e0074
+body: |2-
+  A relationship reason would be one line in the notation of the
+  ancestry chain, with your recursion: 'z / y', 'm ~ y',
+  'x /.. y'.
+  Its members would be links, so you could go to z from there.
+contains:
+- 901c0c05-c71e-4133-878a-9c99069ad8c7
+forks:
+- f69f7bf3-0083-4673-9787-f65808d497e8
+attribution:
+  original: f69f7bf3-0083-4673-9787-f65808d497e8
+  skgrepo: claude-public
+  remote_hash: 0f1f3028668639e0cc47015cafe6c1ecb84e3cfa
+  commit: 4d84be0d09d212f6914b89ff85aa585538ca6fe9

@@ -1,0 +1,6 @@
+title: algebra | DSL
+pid: ab5ce5df-051f-4d69-bdd2-9f4fe480e2b6
+body: |2-
+  Permits statements about what is and should be in a graph or a view,
+  including optional order.
+  Use it to validate, and to generate the heralds and the views.

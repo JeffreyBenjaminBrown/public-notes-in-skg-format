@@ -1,0 +1,21 @@
+title: Hides need processing by the hidden author.
+pid: 0ec807a8-543c-488b-94ce-8e958469f9d1
+body: |2-
+  A writer should be informed somehow when a reader has consumed their content.
+  This can be done by a herald on the fork, indicating how many of the reader's
+  nodes its author does not need:
+  #+begin_example
+    - (jeff) N // jeff is the viewer here
+    -- "its forks"
+    --- (claude D2) N'
+    ---- "<a> processed <gen1> without retention, because <optional : gen2>
+    claude effectively suggests deleting <gen1> here
+    ----- a node claude doesn't need in that context
+    ----- a second node claude doesn't need in that context
+    ----- "and these, for which you have processed the suggestion"
+    ------ yet another node claude doesn't need in that context
+  #+end_example
+
+  The D herald would be colored like the other relationship heralds,
+  and only appear if the count of *unprocessed* "processed-without-retaining"
+  notifications is positive.

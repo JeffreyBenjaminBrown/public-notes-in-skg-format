@@ -1,0 +1,6 @@
+title: Integrating a node from a fork should not immediately hide it
+pid: b058fdb4-57c7-4e45-99aa-e225ef3c6ab0
+body: |2-
+  from the forks view; it should instead stay until the user marks it processed.
+  (PITFALL: This is a distinct kind of mark from the diff view marks,
+  although the experiences should probably be similar.)

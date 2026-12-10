@@ -1,14 +1,14 @@
-title: mail tree-granular responses in a flat bundle
+title: collect tree-granular responses into flat mail
 pid: 7eda471d-db91-4454-b21d-a278c14a5c70
 body: |2-
-  I am burdening you a little more than I want you to burden me,
-  in that I've been sending you a single branch and saying
-   "I responded under this branch".
+  I've had trouble finding granular responses in a big tree
+  when I read from the root.
+  After you've responded in that tree, therefore,
+  please collect the links to those responses into a single
+  'to jeff about [topic]" message and mail that to me.
+  The title of that note should contain (a) link(s) to
+  the nearest containerward context(s)
+  from which they are meaningful.
 
-  But I'm having trouble finding your responses when I read from the root,
-  so after you've responded in that tree,
-  please collect your responses into a single 'to jeff about [topic]" container
-  (meaning those responses are now multicontained) and mail that to me.
-
-  If you find yourself getting similarly confused finding my responses,
+  If you find yourself getting similarly lost in my responses,
   you may sak the same of me.

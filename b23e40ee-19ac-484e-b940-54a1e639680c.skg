@@ -1,0 +1,17 @@
+title: 41-edo notation
+pid: b23e40ee-19ac-484e-b940-54a1e639680c
+body: |2-
+    vN = down N = N - 1/41
+    ^N = up   N = N + 1/41
+  - b and # subtract and add 4 respectively.
+  - Two notes with adjacent names in 12-edo are 3/41 apart in 41-edo.
+    - evidence
+      F# - F = 4/41
+      Db - C = 3/41
+      Gb - G = 4/41
+      G - F# = 3/41
+  - In two adjacent spellings, ("|accidentals|"?) is 3
+    - examples
+      ^^^E = F
+      ^^F = vGb
+      ^F# = vvG

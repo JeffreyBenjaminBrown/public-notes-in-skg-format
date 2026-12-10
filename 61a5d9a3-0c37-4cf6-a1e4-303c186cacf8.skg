@@ -1,0 +1,6 @@
+title: The message when link to a title that includes a link
+pid: 61a5d9a3-0c37-4cf6-a1e4-303c186cacf8
+body: |2-
+  is "Are you sure?" It should provide context: "Are you sure you want to make
+  that title, which contains a link, into a link? (There's nothing wrong
+  with that, and sometimes it's appropriate, but it can be confusing.)

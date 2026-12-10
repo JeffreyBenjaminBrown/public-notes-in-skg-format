@@ -1,0 +1,21 @@
+title: The graph should express justifications for hiding.
+pid: 15b6a050-06a7-4ee7-957b-175d83ee95c5
+body: |2-
+  I should be able to say why I don't need it.
+  The natural way, I think, would be folders like this:
+
+  #+begin_example
+    - (mine) N
+    -- its flock (followed + followers)
+    --- (yours) F
+    ---- // your H used to be here, but I put it below
+    ---- <c> does not need <gen1> because <opt : gen2>
+    ----- (yours) H
+    ------ maybe a node that resembles H, whose existence justifies ignoring H
+    ------ maybe another node that resembles H
+    ----- (yours) I
+    ------ maybe a node that resembles I
+    ...
+  #+end_example
+  In the above "gen1" refers to the H and I below, and "gen2"
+  to their children.

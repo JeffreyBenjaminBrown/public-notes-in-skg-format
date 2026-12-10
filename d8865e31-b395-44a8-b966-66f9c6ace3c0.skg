@@ -1,0 +1,18 @@
+title: view of (followed + followers)
+pid: d8865e31-b395-44a8-b966-66f9c6ace3c0
+body: |2-
+  If you processed something, and it or its recursive content have since changed,
+  you'll want to know. Therefore a view of forked content should include
+  a new kind of folder:
+  #+begin_example
+    * x
+    ** its mirrors // content omitted in this presentation
+    ** its mirrorerd content
+    *** these, which you processed without integrating
+    *** these, which you have processed and integrated
+    *** these, which you processed earlier versions of // NEW
+    *** <unprocessed member node>
+    *** <unprocessed member node>
+    ...
+  #+end_example
+  The new folder applies both to 'its mirrors' and 'its mirrored content'.

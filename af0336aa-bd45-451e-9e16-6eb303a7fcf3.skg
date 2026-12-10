@@ -1,0 +1,6 @@
+title: to inline monospaced ASCII
+pid: af0336aa-bd45-451e-9e16-6eb303a7fcf3
+body: |2-
+  Indent each line of the entire picture by at least 4 spaces.
+  Each line can include a distinct amount of leading space
+  after those first 4 spaces.

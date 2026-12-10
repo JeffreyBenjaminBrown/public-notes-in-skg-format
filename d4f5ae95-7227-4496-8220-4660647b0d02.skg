@@ -1,0 +1,23 @@
+title: missing herald across mentioner folder
+pid: d4f5ae95-7227-4496-8220-4660647b0d02
+body: |2-
+  There should be a "b" in the herald of the third node in the following subview:
+
+    *** (skg (vnid 0i) node (gnid 51dd83e2-85a4-4178-90e3-c9592607e91a) (skgRepos (nodeRepo public)) writeProtected (view (rels (mentions (in 1 (substantive 1)) (out 1 (ancestors 2))) (follows (in 1))) (birth (mentions out 2)))) [[id:e8a5f932-699b-41f7-8b97-698ace68a6e6][import and improve the docs]]
+    **** (skg (vnid 0j) mentionerFolder)
+    ***** (skg (vnid 0k) node (gnid a16274e3-aa8d-4c5a-9dff-ae6cd4129d20) (skgRepos (nodeRepo claude-public)) writeProtected (view omittedBody (rels (contains (in 1 (foreign 1))) (mentions (out 1 (ancestors 2)))) (birth (mentions out 2)) repoBoundary)) "import and improve the docs": another mind of mine is working on it now.
+
+  When drawing a mentioners folder:
+  #+begin_example
+    - x
+    -- its mentioners
+    --- y
+    --- z
+  #+end_example
+  it makes sense to carry x leafward in memory when drawing "its mentioners",
+  to avoid having to traverse rootward from y and z and potentially many others
+  to rediscover x each time.
+
+  All the folders that relate something to an ancestor ought to do this,
+  to include the ancestor(s) whose existence(s) explain the folder,
+  so that they can put the ancestors in the heralds.

@@ -1,0 +1,4 @@
+title: a simplification that might help
+pid: 05c094e8-85dd-4562-b87f-5077b0334ad2
+body: |2-
+  If I search for x and y, find the minimal meaningful subexpression containing both of them, and sort first on how complex that is, and after that how complex the rest of the text is, with no need to parse subexpressions in the rest of the node.

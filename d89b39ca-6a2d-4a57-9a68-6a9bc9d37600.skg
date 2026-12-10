@@ -1,0 +1,12 @@
+title: There might be multiple justifications.
+pid: d89b39ca-6a2d-4a57-9a68-6a9bc9d37600
+body: |2-
+  The same syntax works:
+  #+begin_example
+    it hides gen1 because gen2
+      x which it hides
+        a which justifies that it hides x
+        b which justifies that it hides x
+      y which it hides
+      ...
+  #+end_example

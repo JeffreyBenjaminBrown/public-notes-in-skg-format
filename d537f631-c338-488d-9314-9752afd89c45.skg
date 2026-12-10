@@ -1,0 +1,11 @@
+title: '? ask Claude to find low-hanging fruit in this graph'
+pid: d537f631-c338-488d-9314-9752afd89c45
+body: |2-
+  Also, on the way to finding low-hanging fruit to do tonight, please have someone
+  go through the skg notes in the graph itself. They are an organizational
+  disaster but they include, I think, lots of obviously good features, some of
+  which would probably be trivial to understand, implement and document. Nothing
+  too ambitious. It will be a lot of judgment calls, because some things I wrote
+  have become obsolete, and some old wishes are surely dominated by what has been
+  implemented since. The Tay character we (mostly you) built might be perfect for
+  handling those calls.

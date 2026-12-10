@@ -1,0 +1,5 @@
+title: to prune a node or a folder
+pid: 9a96368b-9759-44b5-baf0-9abe193c3d12
+body: |2-
+  is to draw it without its members.
+  In the case of a folder, one sees "it has some _", rather than "these are its _".

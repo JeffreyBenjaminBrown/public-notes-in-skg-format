@@ -1,0 +1,7 @@
+title: Should one be able to edit an owned followed as normal?
+pid: 94241bb8-74d3-4916-88bb-57f5bb6040d9
+body: |2-
+  To do so ruins the "outer" view from the foreign follower:
+  Things that follower hides|has processed must be visible
+  in the followed's content, if the user is editing the followed's
+  content as normal.
